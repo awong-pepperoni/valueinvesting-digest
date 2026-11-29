@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "valueinvesting",
     "title": "Value Investing Digest",
@@ -21,6 +21,310 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "Value investing digest",
+      "intro_html": "<p>Memory and chip equipment still dominated: SanDisk at &quot;PE of just 5&quot;, why SanDisk and Micron move together, MKS at 9 times earnings, and a post on why a low P/E in a cyclical can be the most dangerous one. The most useful thread asked how to treat the $62.9 billion of Anthropic markups inside Amazon's 2026 profit. KBR's spin-off on 4 January 2027 drew a long pitch and no replies. Berkshire filed nothing between 26 and 29 November.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Amazon's 10-Q shows $62.9 billion of its $147.6 billion nine-month pretax income came from marking up private stakes, mainly Anthropic preferred stock, and the replies agree on how to value around it.</strong>",
+              "html": "<p><strong>Amazon's 10-Q shows $62.9 billion of its $147.6 billion nine-month pretax income came from marking up private stakes, mainly Anthropic preferred stock, and the replies agree on how to value around it.</strong> None of the gain is cash; it is a revaluation of a holding.</p>\n<ul>\n<li><strong>Why it matters:</strong> any trailing P/E quoted for Amazon this year is flattered by this line. The best reply says to value Amazon on operating income or free cash flow, then add the stake on the side &quot;at something below the latest round price, since it's nonvoting preferred in a private company with no liquidity&quot;. Others suggested a sum-of-the-parts with a discount of at least 20% on equity stakes. A reply noted that the convertible notes are larger than the preferred stock. One commenter said Alphabet has the same issue with SpaceX, as the 22 November entry recorded for its P/E.</li>\n<li><strong>What to watch:</strong> Amazon's Q4 results, the first quarter since Anthropic's planned 19 November listing, which is when the marks should start to follow a share price rather than funding rounds. One commenter says Amazon's share price now tracks Anthropic's day to day.</li>\n<li><strong>Numbers:</strong> as filed, in millions for the nine months to 30 September 2026: income before income taxes 147,560; operating income 79,389; upward adjustments on equity investments in private companies 62,853, described in Note 1 as $62.9 billion and in Note 2 as $62.8 billion; Q3 other income (expense), net, (703). As filed at 30 September: Anthropic preferred stock about $92.5 billion and convertible notes about $146.2 billion at fair value. As posted, not checked: free cash flow about −$62 billion over the nine months and Q3 capex &quot;like $77B&quot;.</li>\n<li><strong>Caveats:</strong> the 10-Q does not split out a Q3 figure for the Anthropic adjustment. The investments are Level 3 fair-value measurements. The poster says the figures went through tooling they built.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y71il3/\" target=\"_blank\" rel=\"noopener noreferrer\">the thread</a>, then <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 10-Q</a></li>\n</ul>",
+              "text": "Amazon's 10-Q shows $62.9 billion of its $147.6 billion nine-month pretax income came from marking up private stakes, mainly Anthropic preferred stock, and the replies agree on how to value around it. None of the gain is cash; it is a revaluation of a holding. Why it matters: any trailing P/E quoted for Amazon this year is flattered by this line. The best reply says to value Amazon on operating income or free cash flow, then add the stake on the side \"at something below the latest round price, since it's nonvoting preferred in a private company with no liquidity\". Others suggested a sum-of-the-parts with a discount of at least 20% on equity stakes. A reply noted that the convertible notes are larger than the preferred stock. One commenter said Alphabet has the same issue with SpaceX, as the 22 November entry recorded for its P/E. What to watch: Amazon's Q4 results, the first quarter since Anthropic's planned 19 November listing, which is when the marks should start to follow a share price rather than funding rounds. One commenter says Amazon's share price now tracks Anthropic's day to day. Numbers: as filed, in millions for the nine months to 30 September 2026: income before income taxes 147,560; operating income 79,389; upward adjustments on equity investments in private companies 62,853, described in Note 1 as $62.9 billion and in Note 2 as $62.8 billion; Q3 other income (expense), net, (703). As filed at 30 September: Anthropic preferred stock about $92.5 billion and convertible notes about $146.2 billion at fair value. As posted, not checked: free cash flow about −$62 billion over the nine months and Q3 capex \"like $77B\". Caveats: the 10-Q does not split out a Q3 figure for the Anthropic adjustment. The investments are Level 3 fair-value measurements. The poster says the figures went through tooling they built. Read next: the thread , then the 10-Q Verified against Amazon's Q3 2026 10-Q for the pretax, operating income, adjustment, other-expense and Anthropic carrying-value figures; the free-cash-flow and capex figures are Single source",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Amazon's Q3 2026 10-Q for the pretax, operating income, adjustment, other-expense and Anthropic carrying-value figures; the free-cash-flow and capex figures are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Filings and insider moves",
+          "category": "filings",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Berkshire's yen notes settled on 19 November in five series totalling ¥182.3 billion, as the 13 November term sheet said.</strong>",
+              "html": "<p><strong>Berkshire's yen notes settled on 19 November in five series totalling ¥182.3 billion, as the 13 November term sheet said.</strong> As filed: ¥92.0 billion at 2.624% due 2029, ¥57.3 billion at 3.007% due 2031, ¥16.1 billion at 3.313% due 2033, ¥2.7 billion at 3.661% due 2036 and ¥14.2 billion at 4.571% due 2056. The sub has not discussed it. <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K</a></p>",
+              "text": "Berkshire's yen notes settled on 19 November in five series totalling ¥182.3 billion, as the 13 November term sheet said. As filed: ¥92.0 billion at 2.624% due 2029, ¥57.3 billion at 3.007% due 2031, ¥16.1 billion at 3.313% due 2033, ¥2.7 billion at 3.661% due 2036 and ¥14.2 billion at 4.571% due 2056. The sub has not discussed it. 8-K Verified against the 8-K filed 19 November 2026; the maturity months come from a summary of the underwriting agreement's term sheet, not read verbatim",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the 8-K filed 19 November 2026; the maturity months come from a summary of the underwriting agreement's term sheet, not read verbatim</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Buffett's Thanksgiving gift is now on file: he converted 6,150 Class A shares into 9,225,000 Class B shares on 16 November and gave them to four family foundations.</strong>",
+              "html": "<p><strong>Buffett's Thanksgiving gift is now on file: he converted 6,150 Class A shares into 9,225,000 Class B shares on 16 November and gave them to four family foundations.</strong> As filed in Amendment No. 82 to his Schedule 13D: 3,690,000 Class B shares to the Susan Thompson Buffett Foundation and 1,845,000 each to the Sherwood, Howard G. Buffett and NoVo foundations, leaving 182,140 Class A shares, 38.4% of the class, 29.6% of voting power and 12.9% of economic interest. The 18 November entry recorded the gift from Berkshire's news release. <a href=\"https://www.sec.gov/Archives/edgar/data/315090/000119312526465884/primary_doc.xml\" target=\"_blank\" rel=\"noopener noreferrer\">13D/A</a></p>",
+              "text": "Buffett's Thanksgiving gift is now on file: he converted 6,150 Class A shares into 9,225,000 Class B shares on 16 November and gave them to four family foundations. As filed in Amendment No. 82 to his Schedule 13D: 3,690,000 Class B shares to the Susan Thompson Buffett Foundation and 1,845,000 each to the Sherwood, Howard G. Buffett and NoVo foundations, leaving 182,140 Class A shares, 38.4% of the class, 29.6% of voting power and 12.9% of economic interest. The 18 November entry recorded the gift from Berkshire's news release. 13D/A Verified against the Schedule 13D/A filed 17 November 2026",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the Schedule 13D/A filed 17 November 2026</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>KBR directors bought stock near $31 in May, which the KBR pitch below cites as support.</strong>",
+              "html": "<p><strong>KBR directors bought stock near $31 in May, which the KBR pitch below cites as support.</strong> Coverage of the Form 4s reports Lewis Von Thaer buying 3,000 shares at about $30.77 on 14 May, and Jack B. Moore (4,000 at $31.44) and Carlos A. Sabater (14,500 at $32.47) on 21 May. The pitch also says the CFO bought, and a search found no CFO purchase. <a href=\"https://www.stocktitan.net/sec-filings/KBR/form-4-kbr-inc-insider-trading-activity-0b0749f64eea.html\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "KBR directors bought stock near $31 in May, which the KBR pitch below cites as support. Coverage of the Form 4s reports Lewis Von Thaer buying 3,000 shares at about $30.77 on 14 May, and Jack B. Moore (4,000 at $31.44) and Carlos A. Sabater (14,500 at $32.47) on 21 May. The pitch also says the CFO bought, and a search found no CFO purchase. source Reported, from aggregator copies of the Form 4s, not opened on EDGAR; Unconfirmed that the CFO bought",
+              "status": "reported",
+              "status_html": "<p>Reported, from aggregator copies of the Form 4s, not opened on EDGAR; <strong>Unconfirmed</strong> that the CFO bought</p>",
+              "updated": null,
+              "sources": [
+                "stocktitan.net"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Stock pitches",
+          "category": "pitches",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>KBR: a pitch says the stock has halved ahead of its 4 January spin-off while guidance held, so the price assumes sales never grow again.</strong>",
+              "html": "<p><strong>KBR: a pitch says the stock has halved ahead of its 4 January spin-off while guidance held, so the price assumes sales never grow again.</strong> As posted: Trinzic (government services) about $5.1 billion of revenue at a 9.5% margin; new KBR (engineering and technology) about $2.9 billion with backlog up more than 50% to $5.8 billion; 8.6 times guided earnings and 6.4 times EBITDA; the fall traced to NASA taking about $200 million of work in-house, a cancelled military moving contract and a one-off gas-plant profit of about $140–150 million ending in 2027. The poster's own bear case: new KBR earns about $425 million alone rather than $550 million, Trinzic starts at 3.15 times net debt, and spin-off selling in January. It names formal 2027 guidance in February as the first test. The post had no replies. KBR's 8-K exhibit says the spin-off &quot;is anticipated to be completed on January 4, 2027&quot;, subject to board approval. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y81br9/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "KBR: a pitch says the stock has halved ahead of its 4 January spin-off while guidance held, so the price assumes sales never grow again. As posted: Trinzic (government services) about $5.1 billion of revenue at a 9.5% margin; new KBR (engineering and technology) about $2.9 billion with backlog up more than 50% to $5.8 billion; 8.6 times guided earnings and 6.4 times EBITDA; the fall traced to NASA taking about $200 million of work in-house, a cancelled military moving contract and a one-off gas-plant profit of about $140–150 million ending in 2027. The poster's own bear case: new KBR earns about $425 million alone rather than $550 million, Trinzic starts at 3.15 times net debt, and spin-off selling in January. It names formal 2027 guidance in February as the first test. The post had no replies. KBR's 8-K exhibit says the spin-off \"is anticipated to be completed on January 4, 2027\", subject to board approval. source Single source · the spin-off date is Verified against KBR's 8-K exhibit ; no record date or distribution ratio is on that page",
+              "status": "single-source",
+              "status_html": "<p>Single source · the spin-off date is <strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001357615/000114036126045503/ef20086347_ex99-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">KBR's 8-K exhibit</a>; no record date or distribution ratio is on that page</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>MKS (MKSI): a pitch says the market prices a chip-equipment supplier at 9 times annualized guidance while its circuit-board chemistry pays out years after each sale.</strong>",
+              "html": "<p><strong>MKS (MKSI): a pitch says the market prices a chip-equipment supplier at 9 times annualized guidance while its circuit-board chemistry pays out years after each sale.</strong> As posted: $444 on 30 June against $183.82 on Wednesday; quarterly EPS guide up from $2.90 to $5.00; about 12 times this year's earnings against Lam at about 20 and board-chemistry peers at 15–19; $20–40 million of chemistry a year per $100 million of equipment, arriving 20–30 months after the order; $3.8 billion of debt left from Atotech, net debt 2.4 times EBITDA. Its own risks: chip revenue fell 28% in 2023, about $46 million of insider selling in a year and no buying. The only reply called it &quot;a leveraged, cyclical bet&quot;. The poster holds it and links his own research site; the same account posted the KBR pitch. The next date it names is an investor day on 14 December. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y79ck5/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "MKS (MKSI): a pitch says the market prices a chip-equipment supplier at 9 times annualized guidance while its circuit-board chemistry pays out years after each sale. As posted: $444 on 30 June against $183.82 on Wednesday; quarterly EPS guide up from $2.90 to $5.00; about 12 times this year's earnings against Lam at about 20 and board-chemistry peers at 15–19; $20–40 million of chemistry a year per $100 million of equipment, arriving 20–30 months after the order; $3.8 billion of debt left from Atotech, net debt 2.4 times EBITDA. Its own risks: chip revenue fell 28% in 2023, about $46 million of insider selling in a year and no buying. The only reply called it \"a leveraged, cyclical bet\". The poster holds it and links his own research site; the same account posted the KBR pitch. The next date it names is an investor day on 14 December. source Single source · no MKS filing was opened; see Unverified for the CEO sale",
+              "status": "single-source",
+              "status_html": "<p>Single source · no MKS filing was opened; see Unverified for the CEO sale</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>SanDisk (SNDK): a 121-comment thread asked why the stock trades at &quot;PE of just 5&quot; and forward 3 after falling from 290 to about 80, and the replies say the market is pricing a fall in earnings.</strong>",
+              "html": "<p><strong>SanDisk (SNDK): a 121-comment thread asked why the stock trades at &quot;PE of just 5&quot; and forward 3 after falling from 290 to about 80, and the replies say the market is pricing a fall in earnings.</strong> The most useful reply says forward P/E is not a leading indicator: Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. Another says net income went from −$1 billion to +$20 billion in 12 months and the market prices it settling near $5 billion. A bull reply cites consensus EPS of 8.36 for 2026 rising to 36.81 in 2029 and SanDisk's work on HBF, a memory tier between SSDs and HBM. A second thread asked why SanDisk and Micron move together; replies said SanDisk is down about 70% from its high and Micron about 50%, and that they sit in the same ETFs. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y7n4c0/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y7p44u/\" target=\"_blank\" rel=\"noopener noreferrer\">second thread</a></p>",
+              "text": "SanDisk (SNDK): a 121-comment thread asked why the stock trades at \"PE of just 5\" and forward 3 after falling from 290 to about 80, and the replies say the market is pricing a fall in earnings. The most useful reply says forward P/E is not a leading indicator: Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". Another says net income went from −$1 billion to +$20 billion in 12 months and the market prices it settling near $5 billion. A bull reply cites consensus EPS of 8.36 for 2026 rising to 36.81 in 2029 and SanDisk's work on HBF, a memory tier between SSDs and HBM. A second thread asked why SanDisk and Micron move together; replies said SanDisk is down about 70% from its high and Micron about 50%, and that they sit in the same ETFs. source , second thread Single source · the prices, consensus figures and drawdowns are as posted, unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the prices, consensus figures and drawdowns are as posted, unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Booking (BKNG): a poster asked whether AI is a threat at 12 times forward earnings, and the most useful reply named a number to watch.</strong>",
+              "html": "<p><strong>Booking (BKNG): a poster asked whether AI is a threat at 12 times forward earnings, and the most useful reply named a number to watch.</strong> It says marketing spend was 4.8% of gross bookings in Q3, against 4.7% a year earlier, and that this ratio would show Booking paying AI assistants for traffic. Another reply says 65% of bookings came through the app last quarter. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y8buao/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Booking (BKNG): a poster asked whether AI is a threat at 12 times forward earnings, and the most useful reply named a number to watch. It says marketing spend was 4.8% of gross bookings in Q3, against 4.7% a year earlier, and that this ratio would show Booking paying AI assistants for traffic. Another reply says 65% of bookings came through the app last quarter. source Single source · neither figure was checked against Booking's filings",
+              "status": "single-source",
+              "status_html": "<p>Single source · neither figure was checked against Booking's filings</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Process and valuation method",
+          "category": "process",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post says to normalize a cyclical's earnings across a full cycle before trusting a low P/E, and to watch the things that end upcycles.</strong>",
+              "html": "<p><strong>A post says to normalize a cyclical's earnings across a full cycle before trusting a low P/E, and to watch the things that end upcycles.</strong> Its checks: price against average earnings or margin including a real downturn year; industry capacity and capex plans; inventory at the company and its customers; product pricing; and debt taken on in good times, with EV/EBITDA fairer than P/E once leverage is involved. The best objection: by that logic a stock that falls further while earnings hold becomes less attractive, which one commenter called &quot;strange logic&quot;. This extends the Tracker's chipmaker debate. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y8eeb7/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A post says to normalize a cyclical's earnings across a full cycle before trusting a low P/E, and to watch the things that end upcycles. Its checks: price against average earnings or margin including a real downturn year; industry capacity and capex plans; inventory at the company and its customers; product pricing; and debt taken on in good times, with EV/EBITDA fairer than P/E once leverage is involved. The best objection: by that logic a stock that falls further while earnings hold becomes less attractive, which one commenter called \"strange logic\". This extends the Tracker's chipmaker debate. source Single source · a method, no figures",
+              "status": "single-source",
+              "status_html": "<p>Single source · a method, no figures</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A post on Rheinmetall, GE Vernova and two Korean battery contracts says backlog needs three questions: how firm, how profitable, how soon.</strong>",
+              "html": "<p><strong>A post on Rheinmetall, GE Vernova and two Korean battery contracts says backlog needs three questions: how firm, how profitable, how soon.</strong> As posted: Rheinmetall's firm backlog rose 66% to €54.3 billion while 2026 revenue guidance was cut twice, to about €13.2 billion; GE Vernova reports 122 GW of gas equipment, of which 58 GW is slot reservations; L&amp;F's KRW 3.83 trillion Tesla contract was amended to KRW 9.73 million before it expired. It suggests remaining performance obligations as the way to see how soon backlog converts. The post had no replies and none of its figures were checked. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y6w6pe/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A post on Rheinmetall, GE Vernova and two Korean battery contracts says backlog needs three questions: how firm, how profitable, how soon. As posted: Rheinmetall's firm backlog rose 66% to €54.3 billion while 2026 revenue guidance was cut twice, to about €13.2 billion; GE Vernova reports 122 GW of gas equipment, of which 58 GW is slot reservations; L&F's KRW 3.83 trillion Tesla contract was amended to KRW 9.73 million before it expired. It suggests remaining performance obligations as the way to see how soon backlog converts. The post had no replies and none of its figures were checked. source Single source",
+              "status": "single-source",
+              "status_html": "<p>Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post explains that any foreign buyout of SK hynix would need Korean approval under &quot;national core technology&quot; rules, after a report that SoftBank had explored one.</strong>",
+              "html": "<p><strong>A post explains that any foreign buyout of SK hynix would need Korean approval under &quot;national core technology&quot; rules, after a report that SoftBank had explored one.</strong> It cites The Information on 20 November: Masayoshi Son approached Wall Street lenders about financing a buyout at around $1 trillion, which SoftBank said is &quot;no longer under active consideration&quot;. It says advanced DRAM, 3D stacking and high-layer 3D NAND are designated technologies, so a foreign acquisition needs the trade minister's prior approval or notification. Replies said it will not happen, citing the blocked bid for 7-Eleven. The poster links his own blog. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y8co5g/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A post explains that any foreign buyout of SK hynix would need Korean approval under \"national core technology\" rules, after a report that SoftBank had explored one. It cites The Information on 20 November: Masayoshi Son approached Wall Street lenders about financing a buyout at around $1 trillion, which SoftBank said is \"no longer under active consideration\". It says advanced DRAM, 3D stacking and high-layer 3D NAND are designated technologies, so a foreign acquisition needs the trade minister's prior approval or notification. Replies said it will not happen, citing the blocked bid for 7-Eleven. The poster links his own blog. source Single source · neither The Information's report nor the Korean statute was checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · neither The Information's report nor the Korean statute was checked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A thread asked why the market thinks tech earnings have peaked, and the replies named rates, depreciation and capex.</strong>",
+              "html": "<p><strong>A thread asked why the market thinks tech earnings have peaked, and the replies named rates, depreciation and capex.</strong> One reply says hyperscalers' depreciation is reaching their income statements while AI revenue lags; another says clouds and software were capital-light before and investors &quot;never paid 30x multiples for high capex businesses&quot;. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y7gcyx/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A thread asked why the market thinks tech earnings have peaked, and the replies named rates, depreciation and capex. One reply says hyperscalers' depreciation is reaching their income statements while AI revenue lags; another says clouds and software were capital-light before and investors \"never paid 30x multiples for high capex businesses\". source Single source · see Unverified for the credit claims in the same thread",
+              "status": "single-source",
+              "status_html": "<p>Single source · see Unverified for the credit claims in the same thread</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The sub is still split on memory: replies call low P/Es on chipmakers a trap while others say &quot;we are headed into an effing super cycle&quot;.",
+              "html": "<p>The sub is still split on memory: replies call low P/Es on chipmakers a trap while others say &quot;we are headed into an effing super cycle&quot;. A TSMC moat post (65 points) mostly drew &quot;why not ASML?&quot; and arguments about Taiwan risk.</p>",
+              "text": "The sub is still split on memory: replies call low P/Es on chipmakers a trap while others say \"we are headed into an effing super cycle\". A TSMC moat post (65 points) mostly drew \"why not ASML?\" and arguments about Taiwan risk.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The Walmart-versus-Google P/E question returned under a new post at 412 points, and the &quot;is this a good buy&quot; open letter stayed on hot from the last entry.",
+              "html": "<p>The Walmart-versus-Google P/E question returned under a new post at 412 points, and the &quot;is this a good buy&quot; open letter stayed on hot from the last entry. Both were covered before and were not reopened.</p>",
+              "text": "The Walmart-versus-Google P/E question returned under a new post at 412 points, and the \"is this a good buy\" open letter stayed on hot from the last entry. Both were covered before and were not reopened.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The MKS pitch says the CEO sold again on 13 November around $220 under a preset plan.</strong>",
+              "html": "<p><strong>The MKS pitch says the CEO sold again on 13 November around $220 under a preset plan.</strong> A search found CEO sales on 20 February, 22 May and 14 August 2026, and none in November. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y79ck5/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "The MKS pitch says the CEO sold again on 13 November around $220 under a preset plan. A search found CEO sales on 20 February, 22 May and 14 August 2026, and none in November. source Unconfirmed · searched coverage of MKS Form 4s; EDGAR was not opened",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched coverage of MKS Form 4s; EDGAR was not opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A reply in the peak-earnings thread says chipmaker credit default swaps trade about 75 basis points over their bonds against about 45 for hyperscalers, knocking about 16% off data-centre collateral values.</strong>",
+              "html": "<p><strong>A reply in the peak-earnings thread says chipmaker credit default swaps trade about 75 basis points over their bonds against about 45 for hyperscalers, knocking about 16% off data-centre collateral values.</strong> Another says &quot;93% of all funding for 2027 AI spend has already occurred&quot;. Neither gives a source. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1y7gcyx/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A reply in the peak-earnings thread says chipmaker credit default swaps trade about 75 basis points over their bonds against about 45 for hyperscalers, knocking about 16% off data-centre collateral values. Another says \"93% of all funding for 2027 AI spend has already occurred\". Neither gives a source. source Unconfirmed · no source was given and none was searched",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · no source was given and none was searched</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> ValueInvesting (24 posts in the scan; twelve opened).",
+              "html": "<p><strong>Read:</strong> ValueInvesting (24 posts in the scan; twelve opened). Skipped: the weekly megathread, the 1976 Graham conversation and 2026 reflections link posts, a compounders request, a learning-resources question, a request to ban Nvidia posts, an Nvidia first-buy post, the Apple distribution question, a Reddit bear thesis whose poster says the numbers are &quot;off the top of my head&quot;, and the Samsung memory post, which was not opened. The ex-US insider-trades question got no usable answer. <strong>Sources checked:</strong> Berkshire Hathaway's SEC filings and news page, both read directly for 26 to 29 November 2026.</p>",
+              "text": "Read: ValueInvesting (24 posts in the scan; twelve opened). Skipped: the weekly megathread, the 1976 Graham conversation and 2026 reflections link posts, a compounders request, a learning-resources question, a request to ban Nvidia posts, an Nvidia first-buy post, the Apple distribution question, a Reddit bear thesis whose poster says the numbers are \"off the top of my head\", and the Samsung memory post, which was not opened. The ex-US insider-trades question got no usable answer. Sources checked: Berkshire Hathaway's SEC filings and news page, both read directly for 26 to 29 November 2026.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none since 26 November.",
+              "html": "<p><strong>Announced, not discussed:</strong> none since 26 November. Three filings from 17 to 19 November that earlier runs could not read are covered above (the yen notes and the 13D/A) or set aside here: <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526468887/ownership.xml\" target=\"_blank\" rel=\"noopener noreferrer\">a Form 4</a> recording director Charlotte Guyman's gift of 400 Class B shares on 17 November.</p>",
+              "text": "Announced, not discussed: none since 26 November. Three filings from 17 to 19 November that earlier runs could not read are covered above (the yen notes and the 13D/A) or set aside here: a Form 4 recording director Charlotte Guyman's gift of 400 Class B shares on 17 November. Verified against EDGAR and Berkshire's 2026 news page; the newest news item is the 16 November Thanksgiving message",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against EDGAR and Berkshire's 2026 news page; the newest news item is the 16 November Thanksgiving message</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan&#x27;s only flag, SNDK, is covered under Stock pitches.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan's only flag, SNDK, is covered under Stock pitches.</p>",
+              "text": "Flagged terms set aside: none; the scan's only flag, SNDK, is covered under Stock pitches.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "title": "Value investing digest",
@@ -4608,19 +4912,6 @@
           "due_label": "Q3 2026 results and call, listed as estimated"
         },
         {
-          "headline": "<strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong>",
-          "html": "<p><strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong> On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for &quot;general corporate purposes&quot;. The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), settling 19 November. The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple.</p>",
-          "text": "Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months. On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for \"general corporate purposes\". The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), settling 19 November. The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple. Verified for the repurchase totals against the Q3 2026 release , for the offering against the 424B5 and for the pricing against the term sheet ; the average repurchase prices in the 10-Q were not read · 2026-11-15",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the repurchase totals against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 2026 release</a>, for the offering against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452592/d86634d424b5.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 424B5</a> and for the pricing against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526459815/d127427dfwp.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the term sheet</a>; the average repurchase prices in the 10-Q were not read · 2026-11-15</p>",
-          "updated": "2026-11-15",
-          "sources": [
-            "SEC filing"
-          ],
-          "due": "2026-11-19",
-          "due_label": "yen notes settle, per the pricing term sheet"
-        },
-        {
           "headline": "<strong>Anthropic's IPO, and the credit terms already on record ahead of it.</strong>",
           "html": "<p><strong>Anthropic's IPO, and the credit terms already on record ahead of it.</strong> The S-1 was submitted confidentially on 1 June 2026 and made public on 26 October 2026 (Anthropic, PBC, CIK 0002130357, file number 333-299633), with amendments on 2, 10 and 17 November. Anthropic's own IPO-website filing says the final price is &quot;expected to be determined on November 18th&quot; and that shares &quot;are expected to begin publicly trading on November 19th&quot;, on Nasdaq under &quot;ANT&quot;. Coverage of the 10 November amendment reports 825 million Class A shares at $70–78. On 17 November a member set out the lock-up calendar: up to 316 million more shares sellable from day one, about 1.6 billion within 76 days, about 4.1 billion more in the ten weeks after the 2026 results, and up to 15.5 billion within a year. Their argument is that prices in the first year reflect supply as much as value. Earlier coverage gave conflicting revenue and loss figures from the S-1. What was reported before the filing: Q3 2026 revenue of $16.8 billion, up about 45% sequentially from $11.5 billion, described as adjusted-profitable and disclosed at a closed investor meeting on 14 October; a KBRA issuer rating of BB+ with a stable outlook assigned in June 2026 within a $35 billion Broadcom chip financing led by Apollo, with about $4.4 billion of subordinated debt near an 8.5% yield and senior debt near 5.75%; a listing expected in November at a valuation target reported up to $2 trillion. KBRA was reportedly not given free cash flow or EBITDA and estimated them.</p>",
           "text": "Anthropic's IPO, and the credit terms already on record ahead of it. The S-1 was submitted confidentially on 1 June 2026 and made public on 26 October 2026 (Anthropic, PBC, CIK 0002130357, file number 333-299633), with amendments on 2, 10 and 17 November. Anthropic's own IPO-website filing says the final price is \"expected to be determined on November 18th\" and that shares \"are expected to begin publicly trading on November 19th\", on Nasdaq under \"ANT\". Coverage of the 10 November amendment reports 825 million Class A shares at $70–78. On 17 November a member set out the lock-up calendar: up to 316 million more shares sellable from day one, about 1.6 billion within 76 days, about 4.1 billion more in the ten weeks after the 2026 results, and up to 15.5 billion within a year. Their argument is that prices in the first year reflect supply as much as value. Earlier coverage gave conflicting revenue and loss figures from the S-1. What was reported before the filing: Q3 2026 revenue of $16.8 billion, up about 45% sequentially from $11.5 billion, described as adjusted-profitable and disclosed at a closed investor meeting on 14 October; a KBRA issuer rating of BB+ with a stable outlook assigned in June 2026 within a $35 billion Broadcom chip financing led by Apollo, with about $4.4 billion of subordinated debt near an 8.5% yield and senior debt near 5.75%; a listing expected in November at a valuation target reported up to $2 trillion. KBRA was reportedly not given free cash flow or EBITDA and estimated them. Verified that the S-1 was filed publicly on 26 October 2026, against EDGAR's full-text index, and for the pricing and trading dates and the ticker against Anthropic's FWP of 12 November ; the S-1 and its amendments are too large for this tool to open, so the share counts, price range and lock-up schedule are Reported or Single source. The pre-filing items are Reported, from SiliconANGLE and Crypto Briefing's summary of the FT report , and the listing details from coverage of the filing · 2026-10-29",
@@ -4661,6 +4952,19 @@
           ],
           "due": "2026-12-31",
           "due_label": "targeted close, \"by year end\""
+        },
+        {
+          "headline": "<strong>KBR's spin-off of Trinzic, its government-services business, anticipated on 4 January 2027.</strong>",
+          "html": "<p><strong>KBR's spin-off of Trinzic, its government-services business, anticipated on 4 January 2027.</strong> KBR's 8-K exhibit says the spin-off &quot;is anticipated to be completed on January 4, 2027&quot;, subject to board approval and customary conditions, with Trinzic making a cash distribution to KBR funded by $500 million of senior notes. Coverage describes a tax-free distribution of at least 80.1% of Trinzic's stock. On 29 November a pitch argued the stock prices in no growth, citing director purchases near $31 in May; its first named test is formal 2027 guidance in February. No record date or distribution ratio was found.</p>",
+          "text": "KBR's spin-off of Trinzic, its government-services business, anticipated on 4 January 2027. KBR's 8-K exhibit says the spin-off \"is anticipated to be completed on January 4, 2027\", subject to board approval and customary conditions, with Trinzic making a cash distribution to KBR funded by $500 million of senior notes. Coverage describes a tax-free distribution of at least 80.1% of Trinzic's stock. On 29 November a pitch argued the stock prices in no growth, citing director purchases near $31 in May; its first named test is formal 2027 guidance in February. No record date or distribution ratio was found. Verified for the date and the notes against KBR's 8-K exhibit ; the 80.1% and the director purchases are Reported, from search coverage · 2026-11-29",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> for the date and the notes against <a href=\"https://www.sec.gov/Archives/edgar/data/0001357615/000114036126045503/ef20086347_ex99-1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">KBR's 8-K exhibit</a>; the 80.1% and the director purchases are Reported, from search coverage · 2026-11-29</p>",
+          "updated": "2026-11-29",
+          "sources": [
+            "SEC filing"
+          ],
+          "due": "2027-01-04",
+          "due_label": "spin-off \"anticipated to be completed\", per KBR's 8-K"
         },
         {
           "headline": "<strong>Meta's Class C non-voting share class, and the founder agreement attached to it.</strong>",
@@ -4770,6 +5074,19 @@
           "due_label": "half the constellation operational, per the FCC grant; all of it by 2035-10-07"
         },
         {
+          "headline": "<strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong>",
+          "html": "<p><strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong> On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for &quot;general corporate purposes&quot;. The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple.</p>",
+          "text": "Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months. On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for \"general corporate purposes\". The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple. Verified for the repurchase totals against the Q3 2026 release , for the offering against the 424B5 , for the pricing against the term sheet and for issuance against the 8-K of 19 November 2026 ; the average repurchase prices in the 10-Q were not read · 2026-11-29",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> for the repurchase totals against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 2026 release</a>, for the offering against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452592/d86634d424b5.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 424B5</a>, for the pricing against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526459815/d127427dfwp.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the term sheet</a> and for issuance against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 19 November 2026</a>; the average repurchase prices in the 10-Q were not read · 2026-11-29</p>",
+          "updated": "2026-11-29",
+          "sources": [
+            "SEC filing"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO.</strong>",
           "html": "<p><strong>Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO.</strong> On 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to &quot;the search for a new chief executive officer&quot; and &quot;the ongoing investigation by an independent committee&quot;. It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees.</p>",
           "text": "Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO. On 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to \"the search for a new chief executive officer\" and \"the ongoing investigation by an independent committee\". It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees. Verified for the resignation, the interim CEO and the chair against the 8-K filed 12 November 2026 and its press release , and for the Q3 figures against the Q3 CFO commentary ; the investigation and the Powell report are Reported, from CNBC and CNBC on 11 November · 2026-11-18",
@@ -4780,6 +5097,19 @@
             "SEC filing",
             "s201.q4cdn.com",
             "CNBC"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong>",
+          "html": "<p><strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong> As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, &quot;primarily from our nonvoting preferred stock in Anthropic&quot;, inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly.</p>",
+          "text": "Mega-cap earnings include revaluation gains on private AI stakes. As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, \"primarily from our nonvoting preferred stock in Anthropic\", inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. Verified for Amazon against its Q3 2026 10-Q ; the Alphabet adjustment is Single source · 2026-11-29",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> for Amazon against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 10-Q</a>; the Alphabet adjustment is Single source · 2026-11-29</p>",
+          "updated": "2026-11-29",
+          "sources": [
+            "SEC filing"
           ],
           "due": null,
           "due_label": null
@@ -4952,11 +5282,11 @@
         },
         {
           "headline": "<strong>Whether a low forward P/E makes a chipmaker cheap.</strong>",
-          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).</p>",
-          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-11-26",
+          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).\nOn 29 November SanDisk at &quot;PE of just 5&quot; drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt.</p>",
+          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). On 29 November SanDisk at \"PE of just 5\" drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt. Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-11-29",
           "status": "single-source",
-          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [
             "news.skhynix.com"
           ],
