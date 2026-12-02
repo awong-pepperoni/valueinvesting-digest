@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "valueinvesting",
     "title": "Value Investing Digest",
@@ -21,6 +21,211 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "Value investing digest",
+      "intro_html": "<p>Warren Buffett's death on 1 December filled the sub. Twelve of the 25 hot posts were tributes, quotes or retrospectives, and one 66-point post asked for &quot;No stock pitches or valuations today.&quot; Outside that, members argued over whether 23-hour trading, due from 6 December, hurts retail investors, and Micron's low forward P/E came up again. The only full pitch was a Dutch small-cap DCF. Mostly reaction this run; the useful material is thin.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Berkshire Hathaway announced that Warren Buffett, its Chairman Emeritus, died on 1 December 2026 at 96.</strong>",
+              "html": "<p><strong>Berkshire Hathaway announced that Warren Buffett, its Chairman Emeritus, died on 1 December 2026 at 96.</strong> He had already handed the chair to Howard Buffett in September 2026, and Greg Abel is CEO.</p>\n<ul>\n<li><strong>Why it matters:</strong> the man whose filings this feed tracks as &quot;Berkshire and Warren Buffett&quot; is gone, and the release confirms that leadership had already passed to others. Abel's attached tribute says Buffett's &quot;decision to entrust his Berkshire holdings to his children – Susie, Howard, and Peter – reflects his confidence that they will use his wealth to benefit humanity&quot;. The sub's threads were tributes. The 1,823-point news thread's top replies are jokes about Coke and McDonald's, and nobody discussed what happens to his shares.</li>\n<li><strong>What to watch:</strong> any 8-K, or an amendment to Buffett's Schedule 13D, that reports a change in ownership of his Class A shares; EDGAR showed no Berkshire filing after 19 November when this run checked. Berkshire says it and the family &quot;will honor Warren's life at the next Berkshire annual meeting&quot;.</li>\n<li><strong>Numbers:</strong> as stated in the release: aged 96, retired as Chairman in September 2026. As filed in Amendment No. 82 to his 13D, recorded on 29 November: 182,140 Class A shares after his 16 November gift, 38.4% of the class, 29.6% of voting power and 12.9% of economic interest.</li>\n<li><strong>Caveats:</strong> the release gives no detail on his estate or on how and when his shares pass to the foundations and trusts. Nothing here says when or how they will be sold, and no thread offered a sourced view.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.berkshirehathaway.com/news/dec0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release</a>, then <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yai6ot/\" target=\"_blank\" rel=\"noopener noreferrer\">the main thread</a></li>\n</ul>",
+              "text": "Berkshire Hathaway announced that Warren Buffett, its Chairman Emeritus, died on 1 December 2026 at 96. He had already handed the chair to Howard Buffett in September 2026, and Greg Abel is CEO. Why it matters: the man whose filings this feed tracks as \"Berkshire and Warren Buffett\" is gone, and the release confirms that leadership had already passed to others. Abel's attached tribute says Buffett's \"decision to entrust his Berkshire holdings to his children – Susie, Howard, and Peter – reflects his confidence that they will use his wealth to benefit humanity\". The sub's threads were tributes. The 1,823-point news thread's top replies are jokes about Coke and McDonald's, and nobody discussed what happens to his shares. What to watch: any 8-K, or an amendment to Buffett's Schedule 13D, that reports a change in ownership of his Class A shares; EDGAR showed no Berkshire filing after 19 November when this run checked. Berkshire says it and the family \"will honor Warren's life at the next Berkshire annual meeting\". Numbers: as stated in the release: aged 96, retired as Chairman in September 2026. As filed in Amendment No. 82 to his 13D, recorded on 29 November: 182,140 Class A shares after his 16 November gift, 38.4% of the class, 29.6% of voting power and 12.9% of economic interest. Caveats: the release gives no detail on his estate or on how and when his shares pass to the foundations and trusts. Nothing here says when or how they will be sold, and no thread offered a sourced view. Read next: Berkshire's release , then the main thread Verified against Berkshire's 1 December 2026 release and its 2026 news page; the September retirement is Verified from the release's own wording and the 18 September news title \"Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman\", which was not opened",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's 1 December 2026 release and its 2026 news page; the September retirement is Verified from the release's own wording and the 18 September news title &quot;Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman&quot;, which was not opened</p>",
+              "updated": null,
+              "sources": [
+                "berkshirehathaway.com",
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Stock pitches",
+          "category": "pitches",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Alfen (ALFEN): a Dutch DCF asks how much of its 2023 margin the grid-equipment maker can recover, and finds the price needs more than half.</strong>",
+              "html": "<p><strong>Alfen (ALFEN): a Dutch DCF asks how much of its 2023 margin the grid-equipment maker can recover, and finds the price needs more than half.</strong> As posted: 2025 revenue €435.6 million, two customers about a third of it; operating margin 8.3% in 2023, −6.3% in 2024 and 0.6% in 2025; scenarios of −€1.09, €7.41 and €18.28 a share against €9.07 on 27 November, at a 7.94% discount rate; 85.9% of the value comes from cash flows after 2030. Done backwards, no margin in his tested range justifies €9.07 on its own, but 2030 growth of 6.23% or a 6.81% discount rate would. The best reply said to split revenue and gross margin across chargers, transformers and storage, because the 2023 peak came from chargers, a line that is shrinking. Another reply asked about capitalised development, and the poster answered with €10.2 million capitalised and €5.1 million amortised in 2025. The poster runs a research site, says he holds no position, and names full-year results on 17 February 2027. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yaufz3/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Alfen (ALFEN): a Dutch DCF asks how much of its 2023 margin the grid-equipment maker can recover, and finds the price needs more than half. As posted: 2025 revenue €435.6 million, two customers about a third of it; operating margin 8.3% in 2023, −6.3% in 2024 and 0.6% in 2025; scenarios of −€1.09, €7.41 and €18.28 a share against €9.07 on 27 November, at a 7.94% discount rate; 85.9% of the value comes from cash flows after 2030. Done backwards, no margin in his tested range justifies €9.07 on its own, but 2030 growth of 6.23% or a 6.81% discount rate would. The best reply said to split revenue and gross margin across chargers, transformers and storage, because the 2023 peak came from chargers, a line that is shrinking. Another reply asked about capitalised development, and the poster answered with €10.2 million capitalised and €5.1 million amortised in 2025. The poster runs a research site, says he holds no position, and names full-year results on 17 February 2027. source Single source · no Alfen release was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · no Alfen release was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Process and valuation method",
+          "category": "process",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The patience thread's best answer: Buffett's record shows behaviour beating intelligence, not patience beating it.</strong>",
+              "html": "<p><strong>The patience thread's best answer: Buffett's record shows behaviour beating intelligence, not patience beating it.</strong> The reply quotes &quot;Time is the enemy of the poor business and the friend of the great business&quot; and argues that you need intelligence to tell which is which, while anyone could have copied the picks and did not. Another reply warned that many investors have sat on bad stocks because they thought their thesis was &quot;unshakable and all the volatility was 'just noise'&quot;. A third said size made good ideas scarce for Berkshire in a way it does not for a small investor. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yaq6wg/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "The patience thread's best answer: Buffett's record shows behaviour beating intelligence, not patience beating it. The reply quotes \"Time is the enemy of the poor business and the friend of the great business\" and argues that you need intelligence to tell which is which, while anyone could have copied the picks and did not. Another reply warned that many investors have sat on bad stocks because they thought their thesis was \"unshakable and all the volatility was 'just noise'\". A third said size made good ideas scarce for Berkshire in a way it does not for a small investor. source Single source · a method debate, no figures",
+              "status": "single-source",
+              "status_html": "<p>Single source · a method debate, no figures</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Micron's low forward P/E came back as a question about peak-cycle profits, and the thread added one dated claim.</strong>",
+              "html": "<p><strong>Micron's low forward P/E came back as a question about peak-cycle profits, and the thread added one dated claim.</strong> The post asks how much demand is secured under long-term contracts and whether free cash flow keeps pace with earnings. One reply says Micron &quot;can initiate buybacks&quot; from 9 December. Others repeated that nobody can call the cycle. See the Tracker's chipmaker debate. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yagxy2/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Micron's low forward P/E came back as a question about peak-cycle profits, and the thread added one dated claim. The post asks how much demand is secured under long-term contracts and whether free cash flow keeps pace with earnings. One reply says Micron \"can initiate buybacks\" from 9 December. Others repeated that nobody can call the cycle. See the Tracker's chipmaker debate. source Single source · the 9 December date was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the 9 December date was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A 263-point post says 23-hour trading, due from 6 December, will hurt retail investors through thin overnight liquidity and wider spreads.</strong>",
+              "html": "<p><strong>A 263-point post says 23-hour trading, due from 6 December, will hurt retail investors through thin overnight liquidity and wider spreads.</strong> The top reply, at 250 points, says long-term investors will barely notice and traders will be hit hardest. Another reply says the point is to open US stocks to buyers worldwide. Coverage confirms a 6 December start, subject to conditions: the SEC has given conditional approval to 24X, Cboe EDGX, MEMX, Nasdaq and NYSE Arca, and the launch depends on consolidated data feeds being ready. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1ya98d2/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.wilmerhale.com/en/insights/client-alerts/20260929-23x5-trading-comes-to-us-exchanges-what-firms-should-know-before-launch\" target=\"_blank\" rel=\"noopener noreferrer\">coverage</a></p>",
+              "text": "A 263-point post says 23-hour trading, due from 6 December, will hurt retail investors through thin overnight liquidity and wider spreads. The top reply, at 250 points, says long-term investors will barely notice and traders will be hit hardest. Another reply says the point is to open US stocks to buyers worldwide. Coverage confirms a 6 December start, subject to conditions: the SEC has given conditional approval to 24X, Cboe EDGX, MEMX, Nasdaq and NYSE Arca, and the launch depends on consolidated data feeds being ready. source , coverage Reported, from law-firm and press coverage; no exchange or SEC notice was opened",
+              "status": "reported",
+              "status_html": "<p>Reported, from law-firm and press coverage; no exchange or SEC notice was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "wilmerhale.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A thread on the Fed asked whether a hike this week is priced in, and a reply corrected the date to 8–9 December.</strong>",
+              "html": "<p><strong>A thread on the Fed asked whether a hike this week is priced in, and a reply corrected the date to 8–9 December.</strong> That reply says the target range is 3.75–4.00% after a 25-basis-point hike in September and a hold in October, and the decision and new projections come on 9 December. It adds that a three-month Treasury yield near 4.3% means more tightening is already priced. Most replies said a 25-basis-point hike is priced in and the guidance matters more. The October 2026 FOMC minutes say the median respondent to the New York Fed's Desk survey expected &quot;one rate hike in December and another one in March 2027&quot;. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yabbc0/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://federalreserve.gov/monetarypolicy/fomcminutes20261028.htm\" target=\"_blank\" rel=\"noopener noreferrer\">October minutes</a></p>",
+              "text": "A thread on the Fed asked whether a hike this week is priced in, and a reply corrected the date to 8–9 December. That reply says the target range is 3.75–4.00% after a 25-basis-point hike in September and a hold in October, and the decision and new projections come on 9 December. It adds that a three-month Treasury yield near 4.3% means more tightening is already priced. Most replies said a 25-basis-point hike is priced in and the guidance matters more. The October 2026 FOMC minutes say the median respondent to the New York Fed's Desk survey expected \"one rate hike in December and another one in March 2027\". source , October minutes Reported · the survey line comes from a search summary of the October minutes; the current range and the September hike were not found and are Single source",
+              "status": "reported",
+              "status_html": "<p>Reported · the survey line comes from a search summary of the October minutes; the current range and the September hike were not found and are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "Federal Reserve"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The sub put pitches aside for tributes.",
+              "html": "<p>The sub put pitches aside for tributes. The mega-thread drew quotes from the shareholder letters, including the 1987 letter's &quot;Mr. Market is there to serve you, not to guide you&quot;. A WSJ link on wide moats drew mostly jokes; one reply asked whether Morningstar's analysts can tell when a moat exists.</p>",
+              "text": "The sub put pitches aside for tributes. The mega-thread drew quotes from the shareholder letters, including the 1987 letter's \"Mr. Market is there to serve you, not to guide you\". A WSJ link on wide moats drew mostly jokes; one reply asked whether Morningstar's analysts can tell when a moat exists.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The &quot;is this a good buy&quot; open letter is still on hot from earlier entries and was not reopened.",
+              "html": "<p>The &quot;is this a good buy&quot; open letter is still on hot from earlier entries and was not reopened.</p>",
+              "text": "The \"is this a good buy\" open letter is still on hot from earlier entries and was not reopened.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A 172-point &quot;Japan trick&quot; post says Berkshire hedged its trading-house stakes with yen borrowing at &quot;about 1.2%&quot; and that the bet is up &quot;nearly 130%, about $20 billion on paper&quot;.</strong>",
+              "html": "<p><strong>A 172-point &quot;Japan trick&quot; post says Berkshire hedged its trading-house stakes with yen borrowing at &quot;about 1.2%&quot; and that the bet is up &quot;nearly 130%, about $20 billion on paper&quot;.</strong> Neither figure was sourced. What is on file points the other way for new money: the yen notes Berkshire issued on 19 November cost 2.624% to 4.571%, and its prospectus says the proceeds refinance maturing 2026 and 2027 notes (see the Tracker). A reply added that the dividends were calculated to cover the bond interest, also unsourced. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yay455/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A 172-point \"Japan trick\" post says Berkshire hedged its trading-house stakes with yen borrowing at \"about 1.2%\" and that the bet is up \"nearly 130%, about $20 billion on paper\". Neither figure was sourced. What is on file points the other way for new money: the yen notes Berkshire issued on 19 November cost 2.624% to 4.571%, and its prospectus says the proceeds refinance maturing 2026 and 2027 notes (see the Tracker). A reply added that the dividends were calculated to cover the bond interest, also unsourced. source Unconfirmed · the 1.2% average and the 130% gain were not found in the filings this feed has read; the November coupons are Verified against the 8-K of 19 November 2026",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · the 1.2% average and the 130% gain were not found in the filings this feed has read; the November coupons are Verified against the 8-K of 19 November 2026</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> ValueInvesting (25 posts in the scan; nine opened).",
+              "html": "<p><strong>Read:</strong> ValueInvesting (25 posts in the scan; nine opened). Skipped: the weekly megathread was not on hot; eight tribute or retrospective posts with no investing content; the 2011 &quot;Stop Coddling the Super-Rich&quot; op-ed link; the Apple home-page tribute; a 40-year scorecard post whose figures were not sourced; an MSFT-or-AMZN allocation question; a 0-point Google link post and an NEE link post with no body; the &quot;is this a good buy&quot; open letter, covered on 26 November. <strong>Sources checked:</strong> Berkshire Hathaway's 2026 news page and the 1 December release PDF, read directly; Berkshire's EDGAR filing list, read directly, showed nothing after 19 November.</p>",
+              "text": "Read: ValueInvesting (25 posts in the scan; nine opened). Skipped: the weekly megathread was not on hot; eight tribute or retrospective posts with no investing content; the 2011 \"Stop Coddling the Super-Rich\" op-ed link; the Apple home-page tribute; a 40-year scorecard post whose figures were not sourced; an MSFT-or-AMZN allocation question; a 0-point Google link post and an NEE link post with no body; the \"is this a good buy\" open letter, covered on 26 November. Sources checked: Berkshire Hathaway's 2026 news page and the 1 December release PDF, read directly; Berkshire's EDGAR filing list, read directly, showed nothing after 19 November.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none. Berkshire's only announcement since 29 November, the 1 December release, is covered in Must know.</p>",
+              "text": "Announced, not discussed: none. Berkshire's only announcement since 29 November, the 1 December release, is covered in Must know. Verified against Berkshire's 2026 news page and EDGAR",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's 2026 news page and EDGAR</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan&#x27;s only flag, Omaha, comes from the Buffett posts and is covered in Must know.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan's only flag, Omaha, comes from the Buffett posts and is covered in Must know.</p>",
+              "text": "Flagged terms set aside: none; the scan's only flag, Omaha, comes from the Buffett posts and is covered in Must know.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "Value investing digest",
@@ -5074,9 +5279,22 @@
           "due_label": "half the constellation operational, per the FCC grant; all of it by 2035-10-07"
         },
         {
+          "headline": "<strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong>",
+          "html": "<p><strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong> Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted &quot;his Berkshire holdings to his children – Susie, Howard, and Peter&quot;. As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 2 December. Berkshire says it will honour him at the next annual meeting.</p>",
+          "text": "Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children. Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted \"his Berkshire holdings to his children – Susie, Howard, and Peter\". As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 2 December. Berkshire says it will honour him at the next annual meeting. Verified against Berkshire's release of 1 December 2026 and the 13D/A recorded on 29 November · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.berkshirehathaway.com/news/dec0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release of 1 December 2026</a> and the 13D/A recorded on 29 November · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "berkshirehathaway.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong>",
-          "html": "<p><strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong> On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for &quot;general corporate purposes&quot;. The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple.</p>",
-          "text": "Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months. On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for \"general corporate purposes\". The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple. Verified for the repurchase totals against the Q3 2026 release , for the offering against the 424B5 , for the pricing against the term sheet and for issuance against the 8-K of 19 November 2026 ; the average repurchase prices in the 10-Q were not read · 2026-11-29",
+          "html": "<p><strong>Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months.</strong> On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for &quot;general corporate purposes&quot;. The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. On 2 December a 172-point post said the yen borrowing costs &quot;about 1.2%&quot; on average, which no filing read here supports; the November series cost 2.624% to 4.571%. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple.</p>",
+          "text": "Berkshire Hathaway is buying back its own stock again: about $9.6 billion in Q3 2026 and about $14.4 billion over nine months. On 9 November it also filed a preliminary prospectus for three series of yen senior notes, with amounts and coupons blank and the proceeds for \"general corporate purposes\". The draft refers to ¥73.4 billion of 0.955% notes due 2026 and ¥23.0 billion of 0.203% notes due 2027. The offering priced on 13 November at ¥182.3 billion across five series, at coupons from 2.624% (2029) to 4.571% (2056), and the 8-K confirms issuance on 19 November: ¥92.0 billion (2029), ¥57.3 billion (2031), ¥16.1 billion (2033), ¥2.7 billion (2036) and ¥14.2 billion (2056). The sub reads it as funding for Japanese trading-house stakes, while the prospectus names refinancing the 2026 and 2027 notes. On 2 December a 172-point post said the yen borrowing costs \"about 1.2%\" on average, which no filing read here supports; the November series cost 2.624% to 4.571%. The sub's open question is whether buybacks continue with B shares above the $522.76 price-to-book line one member draws. Commenters say Berkshire's actual test is intrinsic value, not a book multiple. Verified for the repurchase totals against the Q3 2026 release , for the offering against the 424B5 , for the pricing against the term sheet and for issuance against the 8-K of 19 November 2026 ; the average repurchase prices in the 10-Q were not read · 2026-11-29",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> for the repurchase totals against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 2026 release</a>, for the offering against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526452592/d86634d424b5.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 424B5</a>, for the pricing against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526459815/d127427dfwp.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the term sheet</a> and for issuance against <a href=\"https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 19 November 2026</a>; the average repurchase prices in the 10-Q were not read · 2026-11-29</p>",
           "updated": "2026-11-29",
@@ -5282,11 +5500,11 @@
         },
         {
           "headline": "<strong>Whether a low forward P/E makes a chipmaker cheap.</strong>",
-          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).\nOn 29 November SanDisk at &quot;PE of just 5&quot; drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt.</p>",
-          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). On 29 November SanDisk at \"PE of just 5\" drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt. Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-11-29",
+          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).\nOn 29 November SanDisk at &quot;PE of just 5&quot; drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt.\nOn 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked.</p>",
+          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). On 29 November SanDisk at \"PE of just 5\" drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt. On 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked. Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-12-02",
           "status": "single-source",
-          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-11-29</p>",
-          "updated": "2026-11-29",
+          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
             "news.skhynix.com"
           ],
