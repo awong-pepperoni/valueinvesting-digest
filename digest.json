@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "meta": {
     "feed": "valueinvesting",
     "title": "Value Investing Digest",
@@ -21,6 +21,263 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "title": "Value investing digest",
+      "intro_html": "<p>The sub is coming out of its Buffett week. The tribute threads are still hot, and a reposted WSJ story asks whether Berkshire is now open to activists. The most upvoted post this run, at 270 points, complains that the sub only talks about AI and mega-caps and lists 19 non-AI names instead. Elsewhere, members argued over whether Alphabet's P/E is real and whether OpenAI's troubles hit Oracle first. Berkshire filed nothing and announced nothing new, and no story qualified for Must know. A thin run: mostly reaction, with a few useful replies.</p>",
+      "sections": [
+        {
+          "heading": "Filings and insider moves",
+          "category": "filings",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>An activist now controls Ethan Allen's board, and a 3-point pitch calls it a turnaround.</strong>",
+              "html": "<p><strong>An activist now controls Ethan Allen's board, and a 3-point pitch calls it a turnaround.</strong> The post says Doug Bergeron won the November shareholder vote, &quot;replaced the CEO&quot; with an interim pick from Neiman Marcus's e-commerce business and added directors from Chairish, Wayfair and eBay. It says Bergeron built a &quot;$30m position&quot; in the low $20s against $14 now, and that the business can sustain &quot;$550m of annual revenues, 60% gross margin&quot; with no debt. Coverage of the 4 November meeting reports preliminary results: three of Bergeron's five nominees won, including Bergeron, former eBay strategy chief Kristine Miller and former Wayfair chief commercial officer Steve Oblak. Farooq Kathwari lost his seat as chair. Bergeron had promised to install Stefanie Tsen Ward as interim CEO. The only reply questioned where the floor is in a thinly traded stock. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1ycu04v/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://retaildive.com/news/ethan-allen-ceo-out-as-chair-after-activist-board-shakeup/873850\" target=\"_blank\" rel=\"noopener noreferrer\">coverage</a></p>",
+              "text": "An activist now controls Ethan Allen's board, and a 3-point pitch calls it a turnaround. The post says Doug Bergeron won the November shareholder vote, \"replaced the CEO\" with an interim pick from Neiman Marcus's e-commerce business and added directors from Chairish, Wayfair and eBay. It says Bergeron built a \"$30m position\" in the low $20s against $14 now, and that the business can sustain \"$550m of annual revenues, 60% gross margin\" with no debt. Coverage of the 4 November meeting reports preliminary results: three of Bergeron's five nominees won, including Bergeron, former eBay strategy chief Kristine Miller and former Wayfair chief commercial officer Steve Oblak. Farooq Kathwari lost his seat as chair. Bergeron had promised to install Stefanie Tsen Ward as interim CEO. The only reply questioned where the floor is in a thinly traded stock. source , coverage Reported, from Retail Dive and Business of Home via a search summary; no certified vote tally, 8-K or Form 4 was opened, and the $30 million position, Bergeron's title as chair and the CEO change are Single source",
+              "status": "reported",
+              "status_html": "<p>Reported, from <a href=\"https://retaildive.com/news/ethan-allen-ceo-out-as-chair-after-activist-board-shakeup/873850\" target=\"_blank\" rel=\"noopener noreferrer\">Retail Dive</a> and <a href=\"https://businessofhome.com/articles/activist-investor-wins-control-of-ethan-allen\" target=\"_blank\" rel=\"noopener noreferrer\">Business of Home</a> via a search summary; no certified vote tally, 8-K or Form 4 was opened, and the $30 million position, Bergeron's title as chair and the CEO change are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "retaildive.com",
+                "businessofhome.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Stock pitches",
+          "category": "pitches",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A 270-point post set out 19 non-AI names, and the best reply asked about moats rather than cash yields.</strong>",
+              "html": "<p><strong>A 270-point post set out 19 non-AI names, and the best reply asked about moats rather than cash yields.</strong> Its list leans on free-cash-flow yields, all as posted and written with help from a chatbot, by the poster's own account. Examples: NRG at &quot;~14% guided 2027 FCF yield before growth spending&quot;, FISV at &quot;~11% trailing&quot;, GIL at &quot;~11% guided 2026&quot; with a Hanes integration, TDS's Array stake &quot;worth ~$2.2B&quot; against a $3.3 billion market cap, and Boeing at &quot;~14× management's $10B 2029 FCF target&quot;. The top serious reply, at 71 points, says the list picks companies that have fallen hard and looks at near-term cash flow, but misses whether each business has switching costs, network effects or cost advantages that protect that cash. One member who ran four of the names through their own models made a useful distinction about ECHO, pitched as SpaceX at a discount: getting SpaceX shares at a discount to the market price &quot;doesn't necessarily mean getting it below intrinsic value&quot;. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yc658p/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A 270-point post set out 19 non-AI names, and the best reply asked about moats rather than cash yields. Its list leans on free-cash-flow yields, all as posted and written with help from a chatbot, by the poster's own account. Examples: NRG at \"~14% guided 2027 FCF yield before growth spending\", FISV at \"~11% trailing\", GIL at \"~11% guided 2026\" with a Hanes integration, TDS's Array stake \"worth ~$2.2B\" against a $3.3 billion market cap, and Boeing at \"~14× management's $10B 2029 FCF target\". The top serious reply, at 71 points, says the list picks companies that have fallen hard and looks at near-term cash flow, but misses whether each business has switching costs, network effects or cost advantages that protect that cash. One member who ran four of the names through their own models made a useful distinction about ECHO, pitched as SpaceX at a discount: getting SpaceX shares at a discount to the market price \"doesn't necessarily mean getting it below intrinsic value\". source Single source · none of the 19 sets of figures was checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · none of the 19 sets of figures was checked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Novo Nordisk (NVO): a pitch at 12.5 times forward earnings drew replies that the price already reflects slow growth.</strong>",
+              "html": "<p><strong>Novo Nordisk (NVO): a pitch at 12.5 times forward earnings drew replies that the price already reflects slow growth.</strong> As posted: $41 against a 52-week high of $63, 83% gross margin, 34% net margin, a dividend of about 3.5%, and Novo raising its 2026 outlook in November for the third time on oral Wegovy. One reply puts consensus growth over the next three years at 2–3%, about the same as Danish inflation. Others named semaglutide patents expiring in several markets over five years and US drug-price caps. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1ycu7gc/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Novo Nordisk (NVO): a pitch at 12.5 times forward earnings drew replies that the price already reflects slow growth. As posted: $41 against a 52-week high of $63, 83% gross margin, 34% net margin, a dividend of about 3.5%, and Novo raising its 2026 outlook in November for the third time on oral Wegovy. One reply puts consensus growth over the next three years at 2–3%, about the same as Danish inflation. Others named semaglutide patents expiring in several markets over five years and US drug-price caps. source Single source · no Novo release was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · no Novo release was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>MercadoLibre and Sea: a holder asked why both trade near decade-low EV-to-gross-profit multiples, and the replies pointed at customer-acquisition spending.</strong>",
+              "html": "<p><strong>MercadoLibre and Sea: a holder asked why both trade near decade-low EV-to-gross-profit multiples, and the replies pointed at customer-acquisition spending.</strong> The strongest objection says MercadoLibre's recent growth was bought with merchant incentives, customer incentives and cheap credit. The question is whether margins can recover if that spending is cut back. The poster answered that 40 times trailing earnings sits on a &quot;trough&quot; 4.9% net margin against 8–9% in earlier quarters. One reply named a specific signal: MercadoLibre said September was the first month its free, slower shipments on R$19–R$79 orders in Brazil covered their variable costs. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1ycu4zk/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "MercadoLibre and Sea: a holder asked why both trade near decade-low EV-to-gross-profit multiples, and the replies pointed at customer-acquisition spending. The strongest objection says MercadoLibre's recent growth was bought with merchant incentives, customer incentives and cheap credit. The question is whether margins can recover if that spending is cut back. The poster answered that 40 times trailing earnings sits on a \"trough\" 4.9% net margin against 8–9% in earlier quarters. One reply named a specific signal: MercadoLibre said September was the first month its free, slower shipments on R$19–R$79 orders in Brazil covered their variable costs. source Single source · the margin figures and the shipping claim were not checked against MercadoLibre's filings",
+              "status": "single-source",
+              "status_html": "<p>Single source · the margin figures and the shipping claim were not checked against MercadoLibre's filings</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Process and valuation method",
+          "category": "process",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Alphabet thread's correction: a 14.5 times trailing P/E counts one-off gains on its stakes, and one reply put the real figure near 27 times.</strong>",
+              "html": "<p><strong>The Alphabet thread's correction: a 14.5 times trailing P/E counts one-off gains on its stakes, and one reply put the real figure near 27 times.</strong> The post called Alphabet cheap at $282 and about 14.5–15 times trailing earnings. The most useful reply says it is &quot;~27x trailing, and probably ~20x forward&quot;, unless &quot;there will be Anthropic- and SpaceX-sized investment gains every year&quot;. The same reply notes that 2027 earnings estimates are below 2026's. Two other replies said the same more bluntly. This is the same adjustment the Tracker records for Amazon's Anthropic marks. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yddo10/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "The Alphabet thread's correction: a 14.5 times trailing P/E counts one-off gains on its stakes, and one reply put the real figure near 27 times. The post called Alphabet cheap at $282 and about 14.5–15 times trailing earnings. The most useful reply says it is \"~27x trailing, and probably ~20x forward\", unless \"there will be Anthropic- and SpaceX-sized investment gains every year\". The same reply notes that 2027 earnings estimates are below 2026's. Two other replies said the same more bluntly. This is the same adjustment the Tracker records for Amazon's Anthropic marks. source Single source · the 27x and 20x figures are one member's, unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the 27x and 20x figures are one member's, unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The best answer on trimming winners in a volatile market: trim for position size or valuation, not for the market's mood.</strong>",
+              "html": "<p><strong>The best answer on trimming winners in a volatile market: trim for position size or valuation, not for the market's mood.</strong> The top answer says the only good reasons are a position that has grown too large, a price above what you think it is worth, or a changed thesis. Anything else is &quot;market timing wearing a risk-management costume&quot;. Others added that taxes on gains raise the bar for selling a winner. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yd6ka4/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "The best answer on trimming winners in a volatile market: trim for position size or valuation, not for the market's mood. The top answer says the only good reasons are a position that has grown too large, a price above what you think it is worth, or a changed thesis. Anything else is \"market timing wearing a risk-management costume\". Others added that taxes on gains raise the bar for selling a winner. source Single source · a method debate, no figures",
+              "status": "single-source",
+              "status_html": "<p>Single source · a method debate, no figures</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A WSJ story, reposted in full, says Berkshire's board prepared for activists before Buffett died.</strong>",
+              "html": "<p><strong>A WSJ story, reposted in full, says Berkshire's board prepared for activists before Buffett died.</strong> As reported by the WSJ on 3 December, according to people familiar with the matter: directors worried that his death could expose the company and its &quot;$357 billion cash pile&quot; to an activist. The board is &quot;open to streamlining&quot; Berkshire's businesses. Buffett's children are to oversee donating his shares to four family foundations &quot;by the end of 2034&quot;. NetJets chief executive Adam Johnson has been settled on as a possible successor to Abel. The sub was not alarmed. Replies said Abel was chosen to keep the culture, one said Berkshire is &quot;just another holding company now&quot; and would be worth more broken up, and another said Abel is an operator who will change how the businesses run. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yce9jc/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f\" target=\"_blank\" rel=\"noopener noreferrer\">WSJ</a></p>",
+              "text": "A WSJ story, reposted in full, says Berkshire's board prepared for activists before Buffett died. As reported by the WSJ on 3 December, according to people familiar with the matter: directors worried that his death could expose the company and its \"$357 billion cash pile\" to an activist. The board is \"open to streamlining\" Berkshire's businesses. Buffett's children are to oversee donating his shares to four family foundations \"by the end of 2034\". NetJets chief executive Adam Johnson has been settled on as a possible successor to Abel. The sub was not alarmed. Replies said Abel was chosen to keep the culture, one said Berkshire is \"just another holding company now\" and would be worth more broken up, and another said Abel is an operator who will change how the businesses run. source , WSJ Reported, from the WSJ as reposted in the thread; the article was not opened at the source, and the cash figure, the 2034 deadline and the successor are not on any Berkshire filing read here",
+              "status": "reported",
+              "status_html": "<p>Reported, from the WSJ as reposted in the thread; the article was not opened at the source, and the cash figure, the 2034 deadline and the successor are not on any Berkshire filing read here</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "wsj.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A Barron's link on Oracle and CoreWeave's exposure to OpenAI drew one sourced reply on Oracle's cash burn.</strong>",
+              "html": "<p><strong>A Barron's link on Oracle and CoreWeave's exposure to OpenAI drew one sourced reply on Oracle's cash burn.</strong> That reply says Oracle took in about $47 billion of operating cash and spent about $76 billion on capex in the four quarters to August, for free cash flow near −$29 billion, with about $28 billion of capex in the August quarter alone. Oracle's fiscal Q1 2027 release, as summarized by search, gives that quarter's operating cash flow as $23 billion and its free cash flow as −$5 billion, which fits about $28 billion of capex. Another reply says OpenAI commitments make up 20% of AMD's 2027 revenue forecast. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yd4mvy/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle Q1 FY27 release</a></p>",
+              "text": "A Barron's link on Oracle and CoreWeave's exposure to OpenAI drew one sourced reply on Oracle's cash burn. That reply says Oracle took in about $47 billion of operating cash and spent about $76 billion on capex in the four quarters to August, for free cash flow near −$29 billion, with about $28 billion of capex in the August quarter alone. Oracle's fiscal Q1 2027 release, as summarized by search, gives that quarter's operating cash flow as $23 billion and its free cash flow as −$5 billion, which fits about $28 billion of capex. Another reply says OpenAI commitments make up 20% of AMD's 2027 revenue forecast. source , Oracle Q1 FY27 release Reported for the August quarter, from a search summary of Oracle's release; the four-quarter totals and the AMD figure are Single source; the Barron's article was not found",
+              "status": "reported",
+              "status_html": "<p>Reported for the August quarter, from a search summary of Oracle's release; the four-quarter totals and the AMD figure are Single source; the Barron's article was not found</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "oracle.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "A 133-point post argued that Anthropic and OpenAI will end up like telecom carriers: usage caps, a capex treadmill and local models as &quot;home Wi-Fi&quot;.",
+              "html": "<p>A 133-point post argued that Anthropic and OpenAI will end up like telecom carriers: usage caps, a capex treadmill and local models as &quot;home Wi-Fi&quot;. The top reply said Alphabet owns the chips, cloud and data, so &quot;when there's a landlord and a tenant, you generally want to invest in the landlord&quot;.</p>",
+              "text": "A 133-point post argued that Anthropic and OpenAI will end up like telecom carriers: usage caps, a capex treadmill and local models as \"home Wi-Fi\". The top reply said Alphabet owns the chips, cloud and data, so \"when there's a landlord and a tenant, you generally want to invest in the landlord\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The Buffett threads continue.",
+              "html": "<p>The Buffett threads continue. A 154-point link post asked what investors can copy, and the replies split between his early partnership-era bargains and simply holding for decades. The tribute mega-thread and the &quot;is this a good buy&quot; open letter are still on hot and were not reopened.</p>",
+              "text": "The Buffett threads continue. A 154-point link post asked what investors can copy, and the replies split between his early partnership-era bargains and simply holding for decades. The tribute mega-thread and the \"is this a good buy\" open letter are still on hot and were not reopened.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "ASML came up after a 30% pullback; replies made its China sales the deciding question.",
+              "html": "<p>ASML came up after a 30% pullback; replies made its China sales the deciding question.</p>",
+              "text": "ASML came up after a 30% pullback; replies made its China sales the deciding question.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A reply in the Alphabet thread says OpenAI &quot;missed their 20B offer by 20%&quot;, which is not what coverage says.</strong>",
+              "html": "<p><strong>A reply in the Alphabet thread says OpenAI &quot;missed their 20B offer by 20%&quot;, which is not what coverage says.</strong> Reports from late November and early December, citing the FT, Reuters and Bloomberg, say OpenAI cut the round from $30 billion to about $20 billion. They report a first close of about $11 billion on 6 November at a $1.25 trillion valuation, with the round still open. No final close or OpenAI statement was found. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yddo10/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://thenextweb.com/news/openai-20-billion-funding-round-struggles\" target=\"_blank\" rel=\"noopener noreferrer\">coverage</a></p>",
+              "text": "A reply in the Alphabet thread says OpenAI \"missed their 20B offer by 20%\", which is not what coverage says. Reports from late November and early December, citing the FT, Reuters and Bloomberg, say OpenAI cut the round from $30 billion to about $20 billion. They report a first close of about $11 billion on 6 November at a $1.25 trillion valuation, with the round still open. No final close or OpenAI statement was found. source , coverage Unconfirmed · searched press coverage; no primary source, and the \"20%\" shortfall matches none of the reported figures",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched press coverage; no primary source, and the &quot;20%&quot; shortfall matches none of the reported figures</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "thenextweb.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A reply says Berkshire paid &quot;$351.81 per Class A share&quot; of Alphabet.</strong>",
+              "html": "<p><strong>A reply says Berkshire paid &quot;$351.81 per Class A share&quot; of Alphabet.</strong> 13F filings do not report purchase prices, and no Berkshire filing read here gives one. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yddo10/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A reply says Berkshire paid \"$351.81 per Class A share\" of Alphabet. 13F filings do not report purchase prices, and no Berkshire filing read here gives one. source Unconfirmed · not on Berkshire's EDGAR filing list as read this run",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · not on Berkshire's EDGAR filing list as read this run</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> ValueInvesting (25 posts in the scan; eleven opened).",
+              "html": "<p><strong>Read:</strong> ValueInvesting (25 posts in the scan; eleven opened). Skipped: the Buffett mega-thread and the &quot;is this a good buy&quot; open letter, both covered before; the Li Lu tribute, the Barron's scorecard gallery and the Bitcoin-and-Buffett post, all tribute or reaction; the &quot;burning books&quot; Anthropic rant; a 0-point cybersecurity table that links the poster's own site; the 3M gift box link; questions about research tools, software recommendations, ETF picks, DCA and one member's own portfolio. <strong>Sources checked:</strong> Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool because direct requests needed approval in this unattended run. Neither shows anything after 1 December.</p>",
+              "text": "Read: ValueInvesting (25 posts in the scan; eleven opened). Skipped: the Buffett mega-thread and the \"is this a good buy\" open letter, both covered before; the Li Lu tribute, the Barron's scorecard gallery and the Bitcoin-and-Buffett post, all tribute or reaction; the \"burning books\" Anthropic rant; a 0-point cybersecurity table that links the poster's own site; the 3M gift box link; questions about research tools, software recommendations, ETF picks, DCA and one member's own portfolio. Sources checked: Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool because direct requests needed approval in this unattended run. Neither shows anything after 1 December.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none. Berkshire's last filings are a Form 4 and the 8-K of 19 November, and its last news item is the 1 December release on Buffett's death, covered on 2 December.</p>",
+              "text": "Announced, not discussed: none. Berkshire's last filings are a Form 4 and the 8-K of 19 November, and its last news item is the 1 December release on Buffett's death, covered on 2 December. Verified against Berkshire's EDGAR filing list and 2026 news page",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's EDGAR filing list and 2026 news page</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no terms.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no terms. The product names in one Alphabet comment (&quot;Gemini Neon&quot;, &quot;Meta Muse AI&quot;, &quot;OAI Dots&quot;) appear once each, are not investing claims and were not looked up.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no terms. The product names in one Alphabet comment (\"Gemini Neon\", \"Meta Muse AI\", \"OAI Dots\") appear once each, are not investing claims and were not looked up.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "Value investing digest",
@@ -5280,13 +5537,14 @@
         },
         {
           "headline": "<strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong>",
-          "html": "<p><strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong> Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted &quot;his Berkshire holdings to his children – Susie, Howard, and Peter&quot;. As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 2 December. Berkshire says it will honour him at the next annual meeting.</p>",
-          "text": "Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children. Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted \"his Berkshire holdings to his children – Susie, Howard, and Peter\". As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 2 December. Berkshire says it will honour him at the next annual meeting. Verified against Berkshire's release of 1 December 2026 and the 13D/A recorded on 29 November · 2026-12-02",
+          "html": "<p><strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong> Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted &quot;his Berkshire holdings to his children – Susie, Howard, and Peter&quot;. As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 5 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations &quot;by the end of 2034&quot;. It also reported that the board had prepared for activists, is &quot;open to streamlining&quot; the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel.</p>",
+          "text": "Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children. Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted \"his Berkshire holdings to his children – Susie, Howard, and Peter\". As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 5 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations \"by the end of 2034\". It also reported that the board had prepared for activists, is \"open to streamlining\" the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel. Verified against Berkshire's release of 1 December 2026 and the 13D/A recorded on 29 November; the WSJ items are Reported, from the article as reposted in the sub · 2026-12-05",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.berkshirehathaway.com/news/dec0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release of 1 December 2026</a> and the 13D/A recorded on 29 November · 2026-12-02</p>",
-          "updated": "2026-12-02",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.berkshirehathaway.com/news/dec0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release of 1 December 2026</a> and the 13D/A recorded on 29 November; the WSJ items are Reported, from <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yce9jc/\" target=\"_blank\" rel=\"noopener noreferrer\">the article as reposted in the sub</a> · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
-            "berkshirehathaway.com"
+            "berkshirehathaway.com",
+            "r/ValueInvesting"
           ],
           "due": null,
           "due_label": null
@@ -5321,13 +5579,27 @@
         },
         {
           "headline": "<strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong>",
-          "html": "<p><strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong> As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, &quot;primarily from our nonvoting preferred stock in Anthropic&quot;, inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly.</p>",
-          "text": "Mega-cap earnings include revaluation gains on private AI stakes. As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, \"primarily from our nonvoting preferred stock in Anthropic\", inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. Verified for Amazon against its Q3 2026 10-Q ; the Alphabet adjustment is Single source · 2026-11-29",
+          "html": "<p><strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong> As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, &quot;primarily from our nonvoting preferred stock in Anthropic&quot;, inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out.</p>",
+          "text": "Mega-cap earnings include revaluation gains on private AI stakes. As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, \"primarily from our nonvoting preferred stock in Anthropic\", inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out. Verified for Amazon against its Q3 2026 10-Q ; the Alphabet adjustment and the 27x figure are Single source · 2026-12-05",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for Amazon against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 10-Q</a>; the Alphabet adjustment is Single source · 2026-11-29</p>",
-          "updated": "2026-11-29",
+          "status_html": "<p><strong>Verified</strong> for Amazon against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 10-Q</a>; the Alphabet adjustment and the 27x figure are Single source · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
             "SEC filing"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>An activist controls Ethan Allen's board after the 4 November 2026 annual meeting.</strong>",
+          "html": "<p><strong>An activist controls Ethan Allen's board after the 4 November 2026 annual meeting.</strong> Coverage of the preliminary results says three of Doug Bergeron's five nominees won seats, including Bergeron, and Farooq Kathwari lost his seat as chair. Bergeron had promised to replace Kathwari as CEO with Stefanie Tsen Ward on an interim basis; Kathwari's contract was reported to run to 30 June 2027. On 5 December a pitch said the CEO had already been replaced and Bergeron had built a &quot;$30m position&quot; in the low $20s. The open item is the filings: a certified vote tally, an 8-K on the CEO change, and any Form 4s for Bergeron's stake.</p>",
+          "text": "An activist controls Ethan Allen's board after the 4 November 2026 annual meeting. Coverage of the preliminary results says three of Doug Bergeron's five nominees won seats, including Bergeron, and Farooq Kathwari lost his seat as chair. Bergeron had promised to replace Kathwari as CEO with Stefanie Tsen Ward on an interim basis; Kathwari's contract was reported to run to 30 June 2027. On 5 December a pitch said the CEO had already been replaced and Bergeron had built a \"$30m position\" in the low $20s. The open item is the filings: a certified vote tally, an 8-K on the CEO change, and any Form 4s for Bergeron's stake. Reported, from Retail Dive and Business of Home via a search summary; the CEO change and the stake are Single source · 2026-12-05",
+          "status": "reported",
+          "status_html": "<p>Reported, from <a href=\"https://retaildive.com/news/ethan-allen-ceo-out-as-chair-after-activist-board-shakeup/873850\" target=\"_blank\" rel=\"noopener noreferrer\">Retail Dive</a> and <a href=\"https://businessofhome.com/articles/activist-investor-wins-control-of-ethan-allen\" target=\"_blank\" rel=\"noopener noreferrer\">Business of Home</a> via a search summary; the CEO change and the stake are Single source · 2026-12-05</p>",
+          "updated": "2026-12-05",
+          "sources": [
+            "retaildive.com",
+            "businessofhome.com"
           ],
           "due": null,
           "due_label": null
