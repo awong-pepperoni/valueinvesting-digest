@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-08",
   "meta": {
     "feed": "valueinvesting",
     "title": "Value Investing Digest",
@@ -21,6 +21,306 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-08",
+      "title": "Value investing digest",
+      "intro_html": "<p>Reddit's own stock was the sub's main subject this run, in two threads arguing over whether the Q3 user numbers broke the thesis or whether insider selling is just stock pay being cashed. Elsewhere, a beaten-down memory stock at a forward P/E of 3 drew the usual cycle warnings, and members asked what Amazon is getting for its AI spending. The most useful thread was a small one on analog chipmakers, where a reply made the poster test their own numbers. Berkshire filed nothing and announced nothing new.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>An analog-chip pitch's &quot;estimates rose&quot; claim turned out to be mostly the calendar, and the poster showed it after a reply pushed.</strong>",
+              "html": "<p><strong>An analog-chip pitch's &quot;estimates rose&quot; claim turned out to be mostly the calendar, and the poster showed it after a reply pushed.</strong> The post argued that analog and power chipmakers fell with AI chips from the 2 October peak to the 20 November low while their forward earnings estimates rose, so the multiples fell on price alone.</p>\n<ul>\n<li><strong>Why it matters:</strong> The method carries over to any stock that looks cheaper on forward P/E. In December, a 12-month forward window is rolling into the next fiscal year, which lifts &quot;forward earnings&quot; even if no analyst raises a number. Split the change into the window rolling and real revisions to a fixed year before calling a stock cheaper.</li>\n<li><strong>What to watch:</strong> Revisions to fixed fiscal-year estimates for STMicro (STM) and Microchip (MCHP), not the rolling forward figure; the poster names STM as the cheapest case.</li>\n<li><strong>Numbers:</strong> As posted: from 2 October to 20 November, AI accelerators fell 46%, memory chips 49%, STM and MCHP 32%, ON 28%, ADI 17%, against 10% for the S&amp;P 500. The peer median forward P/E was 16.8x. The poster then said about 17 of the 29 points of estimate growth are &quot;the window rolling into 2027&quot;. They also said MCHP's current-fiscal-year consensus is &quot;basically flat over the last 3 months, -0.3%&quot;, and STM's is &quot;actually down 2%&quot;. TXN and MPWR showed &quot;real increases of about 6.5% each&quot;.</li>\n<li><strong>Caveats:</strong> One member's data, from an unnamed screening source, and none of it was checked. The reply that prompted the check gave a sharper test: ADI fell 17% and MCHP 32% with estimates moving the same way, so the market &quot;trusts those numbers less&quot;. It sorts the basket into names cheap because the sell-off was indiscriminate and names cheap because the estimates themselves are in doubt. On the poster's own figures, MCHP and STM are in the second group.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfkl5m/\" target=\"_blank\" rel=\"noopener noreferrer\">the thread</a></li>\n</ul>",
+              "text": "An analog-chip pitch's \"estimates rose\" claim turned out to be mostly the calendar, and the poster showed it after a reply pushed. The post argued that analog and power chipmakers fell with AI chips from the 2 October peak to the 20 November low while their forward earnings estimates rose, so the multiples fell on price alone. Why it matters: The method carries over to any stock that looks cheaper on forward P/E. In December, a 12-month forward window is rolling into the next fiscal year, which lifts \"forward earnings\" even if no analyst raises a number. Split the change into the window rolling and real revisions to a fixed year before calling a stock cheaper. What to watch: Revisions to fixed fiscal-year estimates for STMicro (STM) and Microchip (MCHP), not the rolling forward figure; the poster names STM as the cheapest case. Numbers: As posted: from 2 October to 20 November, AI accelerators fell 46%, memory chips 49%, STM and MCHP 32%, ON 28%, ADI 17%, against 10% for the S&P 500. The peer median forward P/E was 16.8x. The poster then said about 17 of the 29 points of estimate growth are \"the window rolling into 2027\". They also said MCHP's current-fiscal-year consensus is \"basically flat over the last 3 months, -0.3%\", and STM's is \"actually down 2%\". TXN and MPWR showed \"real increases of about 6.5% each\". Caveats: One member's data, from an unnamed screening source, and none of it was checked. The reply that prompted the check gave a sharper test: ADI fell 17% and MCHP 32% with estimates moving the same way, so the market \"trusts those numbers less\". It sorts the basket into names cheap because the sell-off was indiscriminate and names cheap because the estimates themselves are in doubt. On the poster's own figures, MCHP and STM are in the second group. Read next: the thread Single source · a method thread; the multiples and revisions are as posted and unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · a method thread; the multiples and revisions are as posted and unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Filings and insider moves",
+          "category": "filings",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post counted 128 Reddit insider sales against 4 purchases in two years, and replies said most are scheduled sales of stock pay.</strong>",
+              "html": "<p><strong>A post counted 128 Reddit insider sales against 4 purchases in two years, and replies said most are scheduled sales of stock pay.</strong> The post says Reddit (RDDT) has about $3 billion of net cash and calls management &quot;a problem&quot;. In a reply, the poster named CEO Steve Huffman, CTO Christopher Slowe and COO Jennifer Wong as consistent sellers, and said Wong has sold more since April 2026. The top counter-arguments: any company that pays heavily in stock will show more sales than purchases, partly to cover taxes, and &quot;most of the sales are twice monthly 10b5-1 plans&quot;, in one member's words. Another reply said the stock fell because daily users declined, not because of insiders. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfiiou/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A post counted 128 Reddit insider sales against 4 purchases in two years, and replies said most are scheduled sales of stock pay. The post says Reddit (RDDT) has about $3 billion of net cash and calls management \"a problem\". In a reply, the poster named CEO Steve Huffman, CTO Christopher Slowe and COO Jennifer Wong as consistent sellers, and said Wong has sold more since April 2026. The top counter-arguments: any company that pays heavily in stock will show more sales than purchases, partly to cover taxes, and \"most of the sales are twice monthly 10b5-1 plans\", in one member's words. Another reply said the stock fell because daily users declined, not because of insiders. source Single source · no Reddit Form 4 or 10b5-1 disclosure was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · no Reddit Form 4 or 10b5-1 disclosure was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Stock pitches",
+          "category": "pitches",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Reddit (RDDT): a former holder argues the Q3 report changed the inputs, so $95 is not cheaper than $157 was.</strong>",
+              "html": "<p><strong>Reddit (RDDT): a former holder argues the Q3 report changed the inputs, so $95 is not cheaper than $157 was.</strong> As posted: before Q3 the poster counted 50 million monetizable US daily users, but now counts 23 million, with the rest &quot;barely monetizable&quot;. They expect US daily users to keep falling and net margins to have less room to expand. They sold after &quot;contradictory data, including declining post and comments&quot;. The top reply, from a shareholder, asked the poster to source the claim that revenue growth will &quot;slow significantly&quot;, and got no answer in the thread. Other replies put the stock at &quot;19x earnings, 15x operating and free cash flow&quot; and named stock-based pay as the main problem. A separate list of growth names down 50–70% put Reddit at &quot;~11x 2027 EPS on an EV basis&quot;, against one reply warning that 2027 earnings are guesses the market does not believe. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfv79o/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfi6mm/\" target=\"_blank\" rel=\"noopener noreferrer\">growth list</a></p>",
+              "text": "Reddit (RDDT): a former holder argues the Q3 report changed the inputs, so $95 is not cheaper than $157 was. As posted: before Q3 the poster counted 50 million monetizable US daily users, but now counts 23 million, with the rest \"barely monetizable\". They expect US daily users to keep falling and net margins to have less room to expand. They sold after \"contradictory data, including declining post and comments\". The top reply, from a shareholder, asked the poster to source the claim that revenue growth will \"slow significantly\", and got no answer in the thread. Other replies put the stock at \"19x earnings, 15x operating and free cash flow\" and named stock-based pay as the main problem. A separate list of growth names down 50–70% put Reddit at \"~11x 2027 EPS on an EV basis\", against one reply warning that 2027 earnings are guesses the market does not believe. source , growth list Single source · the user and margin figures are one member's; no Reddit filing was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · the user and margin figures are one member's; no Reddit filing was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Credo (CRDO): the best reply says the cheap forward P/E reflects one customer, and the 10-Q bears out the figures it quotes.</strong>",
+              "html": "<p><strong>Credo (CRDO): the best reply says the cheap forward P/E reflects one customer, and the 10-Q bears out the figures it quotes.</strong> The post asked if Credo is value at $94, near a 52-week low of $86.50. The reply cited note 3 of the 10-Q: &quot;customer A went from 16% of revenue a year ago to 51% this quarter, and the customer that was 64% a year ago is down to 21%&quot;. It said revenue doubled to $540 million, with guidance of $645–655 million. Another reply said GAAP operating margin slipped from about 37% to 27% over two quarters and stock pay of about $88 million roughly equalled the July quarter's free cash flow. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfd99i/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Credo (CRDO): the best reply says the cheap forward P/E reflects one customer, and the 10-Q bears out the figures it quotes. The post asked if Credo is value at $94, near a 52-week low of $86.50. The reply cited note 3 of the 10-Q: \"customer A went from 16% of revenue a year ago to 51% this quarter, and the customer that was 64% a year ago is down to 21%\". It said revenue doubled to $540 million, with guidance of $645–655 million. Another reply said GAAP operating margin slipped from about 37% to 27% over two quarters and stock pay of about $88 million roughly equalled the July quarter's free cash flow. source Verified for revenue of $540.2 million (against $268.0 million a year earlier), the 51%/16% and 21%/64% concentration and the $645.0–655.0 million guidance, against the 10-Q for the quarter ended 31 October 2026 and the earnings release . The concentration figures come from a fetch tool's summary of the note; the 10-Q's end-customer table labels customers differently. The margin and stock-pay figures are Single source",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for revenue of $540.2 million (against $268.0 million a year earlier), the 51%/16% and 21%/64% concentration and the $645.0–655.0 million guidance, against <a href=\"https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 10-Q for the quarter ended 31 October 2026</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the earnings release</a>. The concentration figures come from a fetch tool's summary of the note; the 10-Q's end-customer table labels customers differently. The margin and stock-pay figures are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Conrad Industries (CNRD): a holder puts fair value near $40 on Navy work and excess cash, and the replies were about the OTC listing.</strong>",
+              "html": "<p><strong>Conrad Industries (CNRD): a holder puts fair value near $40 on Navy work and excess cash, and the replies were about the OTC listing.</strong> As posted: backlog rose from $213 million on 1 January 2026 to $364 million at 30 September; market cap $132 million, cash $63 million, no debt, about $330 million of annual revenue. The poster assumes $15 million of normalized net income at 10 times earnings, plus about $50 million of excess cash. The replies offered no counter-argument on the numbers: one passed because the stock trades over the counter, and another expected management to sell to private equity. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfnsxv/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Conrad Industries (CNRD): a holder puts fair value near $40 on Navy work and excess cash, and the replies were about the OTC listing. As posted: backlog rose from $213 million on 1 January 2026 to $364 million at 30 September; market cap $132 million, cash $63 million, no debt, about $330 million of annual revenue. The poster assumes $15 million of normalized net income at 10 times earnings, plus about $50 million of excess cash. The replies offered no counter-argument on the numbers: one passed because the stock trades over the counter, and another expected management to sell to private equity. source Single source · a pitch is one member's argument; no Conrad report was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · a pitch is one member's argument; no Conrad report was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Natural Food International (Hong Kong): the top reply warned about tunneling at family-controlled small caps, and the poster answered from the filings.</strong>",
+              "html": "<p><strong>Natural Food International (Hong Kong): the top reply warned about tunneling at family-controlled small caps, and the poster answered from the filings.</strong> The reply explained the risk: a family that owns 40% but controls the company can move value out through related-party contracts and loans rather than share it through dividends. The poster said the related-party notes show one receivable of RMB 10.1 million, owed by a sister-in-law's company and written off since 2023. They also said the family paid out 49% of FY2025 profit, above its 20–40% target. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfdd2y/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Natural Food International (Hong Kong): the top reply warned about tunneling at family-controlled small caps, and the poster answered from the filings. The reply explained the risk: a family that owns 40% but controls the company can move value out through related-party contracts and loans rather than share it through dividends. The poster said the related-party notes show one receivable of RMB 10.1 million, owed by a sister-in-law's company and written off since 2023. They also said the family paid out 49% of FY2025 profit, above its 20–40% target. source Single source · the post body did not come through the tool; the figures are from the poster's reply, unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the post body did not come through the tool; the figures are from the poster's reply, unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Process and valuation method",
+          "category": "process",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>On SanDisk at a forward P/E of about 3, the best reply showed what that multiple assumes.</strong>",
+              "html": "<p><strong>On SanDisk at a forward P/E of about 3, the best reply showed what that multiple assumes.</strong> Against a trailing P/E of 5.5, earnings must grow &quot;about 83% just to get there&quot;, so &quot;if earnings merely stay flat, you're back at 5.5x&quot;. The top reply, at 166 points, quoted Peter Lynch on buying a cyclical at a low P/E after record earnings. A rebuttal says the stock is already about 70% off its high and peaked &quot;almost 2 quarters ago&quot;. This is the cycle debate the Tracker records. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfmgrn/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "On SanDisk at a forward P/E of about 3, the best reply showed what that multiple assumes. Against a trailing P/E of 5.5, earnings must grow \"about 83% just to get there\", so \"if earnings merely stay flat, you're back at 5.5x\". The top reply, at 166 points, quoted Peter Lynch on buying a cyclical at a low P/E after record earnings. A rebuttal says the stock is already about 70% off its high and peaked \"almost 2 quarters ago\". This is the cycle debate the Tracker records. source Single source · the multiples are as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · the multiples are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Qualcomm's earnings doubled while free cash flow fell by a third, and the replies say the tax reversal is noise and stock pay decides the valuation.</strong>",
+              "html": "<p><strong>Qualcomm's earnings doubled while free cash flow fell by a third, and the replies say the tax reversal is noise and stock pay decides the valuation.</strong> The post's body did not come through the tool, so only the replies are reported here. One said fair value swings from overvalued to &quot;fairly priced at $170&quot; depending only on whether stock pay counts as a cost. Another said &quot;$7.8B of buybacks&quot; left the share count flat, absorbing acquisition shares and stock pay, and suggested free cash flow per share over several years instead. A third reply cited the CFO on the 4 November call: moving data centre into the chip segment takes 3 points off its margin guide, against a $5 billion data-centre revenue target for fiscal 2027. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yf4cwd/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Qualcomm's earnings doubled while free cash flow fell by a third, and the replies say the tax reversal is noise and stock pay decides the valuation. The post's body did not come through the tool, so only the replies are reported here. One said fair value swings from overvalued to \"fairly priced at $170\" depending only on whether stock pay counts as a cost. Another said \"$7.8B of buybacks\" left the share count flat, absorbing acquisition shares and stock pay, and suggested free cash flow per share over several years instead. A third reply cited the CFO on the 4 November call: moving data centre into the chip segment takes 3 points off its margin guide, against a $5 billion data-centre revenue target for fiscal 2027. source Single source · the post was not readable, and the call remarks were not checked against a transcript",
+              "status": "single-source",
+              "status_html": "<p>Single source · the post was not readable, and the call remarks were not checked against a transcript</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>&quot;Adobe at 12x, Coca-Cola at 28x, which moat do you trust?&quot; Most replies said Coke, and one asked to see the disruption in the numbers.</strong>",
+              "html": "<p><strong>&quot;Adobe at 12x, Coca-Cola at 28x, which moat do you trust?&quot; Most replies said Coke, and one asked to see the disruption in the numbers.</strong> The best reply said that before buying a beaten-down business, check whether the numbers show the feared disruption, and said Adobe's do. Asked which number, the poster offered the closest they could find: Q3 subscription costs up 24% against subscription revenue up 14%, with revenue and free cash flow still growing. Another reply argued Adobe's indemnified image library protects it with big advertisers. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yfyo0y/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "\"Adobe at 12x, Coca-Cola at 28x, which moat do you trust?\" Most replies said Coke, and one asked to see the disruption in the numbers. The best reply said that before buying a beaten-down business, check whether the numbers show the feared disruption, and said Adobe's do. Asked which number, the poster offered the closest they could find: Q3 subscription costs up 24% against subscription revenue up 14%, with revenue and free cash flow still growing. Another reply argued Adobe's indemnified image library protects it with big advertisers. source Single source · the 24% and 14% are as posted, unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the 24% and 14% are as posted, unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Asked what Amazon gets for nearly $500 billion of AI spending, replies mostly answered &quot;AWS&quot;, and one quoted the Q3 numbers.</strong>",
+              "html": "<p><strong>Asked what Amazon gets for nearly $500 billion of AI spending, replies mostly answered &quot;AWS&quot;, and one quoted the Q3 numbers.</strong> The top reply listed three parts: compute for AWS, Amazon's own chips, and its open-weight model, Ergo. One reply put 2025 operating cash flow at about $140 billion against $132 billion of capex, leaving free cash flow near $8 billion. Another quoted AWS revenue up 39.3% to $45.98 billion in Q3 and a &quot;$578 billion backlog&quot;. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yf7dt4/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Asked what Amazon gets for nearly $500 billion of AI spending, replies mostly answered \"AWS\", and one quoted the Q3 numbers. The top reply listed three parts: compute for AWS, Amazon's own chips, and its open-weight model, Ergo. One reply put 2025 operating cash flow at about $140 billion against $132 billion of capex, leaving free cash flow near $8 billion. Another quoted AWS revenue up 39.3% to $45.98 billion in Q3 and a \"$578 billion backlog\". source Verified for AWS: $45,984 million, up 39.3%, against Amazon's Q3 2026 release . The $578 billion backlog is not in that release, and the 10-Q was not checked. The 2025 cash-flow figures are Single source",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for AWS: $45,984 million, up 39.3%, against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon's Q3 2026 release</a>. The $578 billion backlog is not in that release, and the 10-Q was not checked. The 2025 cash-flow figures are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A 90-point post says Google now puts sponsored ads above the AI Overview, and an advertiser in the replies saw the effect.</strong>",
+              "html": "<p><strong>A 90-point post says Google now puts sponsored ads above the AI Overview, and an advertiser in the replies saw the effect.</strong> The post gives Google search ad growth as 19%, 17% and 12% for Q1 to Q3 2026, and calls Q3 a possible bottom. A small-business owner said conversions rose &quot;from 1-2 a month to 8 a month&quot; after the change. Someone who works in advertising said Google reps asked, for the first time in 12 years, to move budget from Meta to Demand Gen. One reply cautioned that Google runs many A/B tests, so one user's results are not the standard. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yexy3j/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "A 90-point post says Google now puts sponsored ads above the AI Overview, and an advertiser in the replies saw the effect. The post gives Google search ad growth as 19%, 17% and 12% for Q1 to Q3 2026, and calls Q3 a possible bottom. A small-business owner said conversions rose \"from 1-2 a month to 8 a month\" after the change. Someone who works in advertising said Google reps asked, for the first time in 12 years, to move budget from Meta to Demand Gen. One reply cautioned that Google runs many A/B tests, so one user's results are not the standard. source Single source · the growth rates were not checked against Alphabet's releases",
+              "status": "single-source",
+              "status_html": "<p>Single source · the growth rates were not checked against Alphabet's releases</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>23-hour trading began as scheduled, and the Barron's thread was mostly jokes.</strong>",
+              "html": "<p><strong>23-hour trading began as scheduled, and the Barron's thread was mostly jokes.</strong> The useful replies: retail brokers &quot;haven't implemented this change yet&quot;, mutual funds still price at 4 p.m., and overnight trading means wide spreads and thin liquidity. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yeqrqm/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "23-hour trading began as scheduled, and the Barron's thread was mostly jokes. The useful replies: retail brokers \"haven't implemented this change yet\", mutual funds still price at 4 p.m., and overnight trading means wide spreads and thin liquidity. source Reported · the start date was covered on 2 December; broker readiness is Single source",
+              "status": "reported",
+              "status_html": "<p>Reported · the start date was covered on 2 December; broker readiness is Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The Buffett tribute thread is still the top post at 752 points.",
+              "html": "<p>The Buffett tribute thread is still the top post at 752 points. The rest of the Buffett material was lessons: Mr. Market, volatility versus risk, and a 0-point post saying the sub misreads <em>The Intelligent Investor</em>.</p>",
+              "text": "The Buffett tribute thread is still the top post at 752 points. The rest of the Buffett material was lessons: Mr. Market, volatility versus risk, and a 0-point post saying the sub misreads The Intelligent Investor .",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Growth names outside the AI build-out (Reddit, MercadoLibre, Sea, Nubank, Netflix) are being pitched as cheap after falling 50–70%, by the posters&#x27; own figures.",
+              "html": "<p>Growth names outside the AI build-out (Reddit, MercadoLibre, Sea, Nubank, Netflix) are being pitched as cheap after falling 50–70%, by the posters' own figures. Replies are split on whether 2027 estimates can be trusted.</p>",
+              "text": "Growth names outside the AI build-out (Reddit, MercadoLibre, Sea, Nubank, Netflix) are being pitched as cheap after falling 50–70%, by the posters' own figures. Replies are split on whether 2027 estimates can be trusted.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "X-energy (XE) drew one sober reply: no customer has made a final investment decision, and it burned &quot;$314M in the first nine months of 2026&quot;, as posted.",
+              "html": "<p>X-energy (XE) drew one sober reply: no customer has made a final investment decision, and it burned &quot;$314M in the first nine months of 2026&quot;, as posted. ASML, EnSilica and a books question drew nothing that could be checked.</p>",
+              "text": "X-energy (XE) drew one sober reply: no customer has made a final investment decision, and it burned \"$314M in the first nine months of 2026\", as posted. ASML, EnSilica and a books question drew nothing that could be checked.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Google post says Michael Burry values Google at &quot;~$75 per share&quot; and that Berkshire &quot;bought $10 Billion worth of Google stock at $350&quot;.</strong>",
+              "html": "<p><strong>The Google post says Michael Burry values Google at &quot;~$75 per share&quot; and that Berkshire &quot;bought $10 Billion worth of Google stock at $350&quot;.</strong> Neither has a source in the thread. 13F filings do not report purchase prices, and Burry's fund no longer files 13Fs (see Tracker). <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yexy3j/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "The Google post says Michael Burry values Google at \"~$75 per share\" and that Berkshire \"bought $10 Billion worth of Google stock at $350\". Neither has a source in the thread. 13F filings do not report purchase prices, and Burry's fund no longer files 13Fs (see Tracker). source Unconfirmed · not on Berkshire's EDGAR filing list as read this run; no Burry source looked for beyond the Tracker's record",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · not on Berkshire's EDGAR filing list as read this run; no Burry source looked for beyond the Tracker's record</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> ValueInvesting (24 posts in the scan; fourteen opened).",
+              "html": "<p><strong>Read:</strong> ValueInvesting (24 posts in the scan; fourteen opened). Skipped: the Buffett mega-thread (covered 2 December), the weekly megathread, the Mr. Market, 10-K, moat-definition, books and &quot;never sell&quot; posts, the volatility link post and the Intelligent Investor post, all method restatements with no new figures; the ASML and EnSilica posts, one-line pitches with nothing checkable. <strong>Sources checked:</strong> Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool. The latest filing is from 19 November and the latest news item from 1 December.</p>",
+              "text": "Read: ValueInvesting (24 posts in the scan; fourteen opened). Skipped: the Buffett mega-thread (covered 2 December), the weekly megathread, the Mr. Market, 10-K, moat-definition, books and \"never sell\" posts, the volatility link post and the Intelligent Investor post, all method restatements with no new figures; the ASML and EnSilica posts, one-line pitches with nothing checkable. Sources checked: Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool. The latest filing is from 19 November and the latest news item from 1 December.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none.</p>",
+              "text": "Announced, not discussed: none. Verified against Berkshire's EDGAR filing list and 2026 news page",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's EDGAR filing list and 2026 news page</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no terms.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no terms. &quot;Gemini Neon&quot; and Amazon's &quot;Ergo&quot; model each appear in replies, are product names rather than investing claims, and were not looked up.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no terms. \"Gemini Neon\" and Amazon's \"Ergo\" model each appear in replies, are product names rather than investing claims, and were not looked up.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "Value investing digest",
@@ -5537,8 +5837,8 @@
         },
         {
           "headline": "<strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong>",
-          "html": "<p><strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong> Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted &quot;his Berkshire holdings to his children – Susie, Howard, and Peter&quot;. As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 5 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations &quot;by the end of 2034&quot;. It also reported that the board had prepared for activists, is &quot;open to streamlining&quot; the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel.</p>",
-          "text": "Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children. Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted \"his Berkshire holdings to his children – Susie, Howard, and Peter\". As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 5 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations \"by the end of 2034\". It also reported that the board had prepared for activists, is \"open to streamlining\" the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel. Verified against Berkshire's release of 1 December 2026 and the 13D/A recorded on 29 November; the WSJ items are Reported, from the article as reposted in the sub · 2026-12-05",
+          "html": "<p><strong>Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children.</strong> Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted &quot;his Berkshire holdings to his children – Susie, Howard, and Peter&quot;. As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 8 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations &quot;by the end of 2034&quot;. It also reported that the board had prepared for activists, is &quot;open to streamlining&quot; the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel.</p>",
+          "text": "Warren Buffett died on 1 December 2026, aged 96, and Berkshire says he entrusted his Berkshire holdings to his children. Berkshire's release calls him Chairman Emeritus and says he retired as Chairman in September 2026. Howard Buffett chairs the board and Greg Abel is CEO. Abel's attached tribute says Buffett entrusted \"his Berkshire holdings to his children – Susie, Howard, and Peter\". As filed after his 16 November gift, he held 182,140 Class A shares, 29.6% of voting power. The open item is the filing that records what happens to those shares: no 8-K or 13D amendment was on EDGAR as of 8 December. Berkshire says it will honour him at the next annual meeting. The WSJ reported on 3 December, from unnamed sources, that his children are settling the estate and are to oversee donating his shares to four family foundations \"by the end of 2034\". It also reported that the board had prepared for activists, is \"open to streamlining\" the businesses, and has settled on NetJets chief executive Adam Johnson as a possible successor to Abel. Verified against Berkshire's release of 1 December 2026 and the 13D/A recorded on 29 November; the WSJ items are Reported, from the article as reposted in the sub · 2026-12-05",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.berkshirehathaway.com/news/dec0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire's release of 1 December 2026</a> and the 13D/A recorded on 29 November; the WSJ items are Reported, from <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yce9jc/\" target=\"_blank\" rel=\"noopener noreferrer\">the article as reposted in the sub</a> · 2026-12-05</p>",
           "updated": "2026-12-05",
@@ -5772,11 +6072,11 @@
         },
         {
           "headline": "<strong>Whether a low forward P/E makes a chipmaker cheap.</strong>",
-          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).\nOn 29 November SanDisk at &quot;PE of just 5&quot; drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt.\nOn 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked.</p>",
-          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). On 29 November SanDisk at \"PE of just 5\" drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt. On 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked. Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-12-02",
+          "html": "<p><strong>Whether a low forward P/E makes a chipmaker cheap.</strong> Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at &quot;~13x&quot; forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it &quot;expects the structure in which demand exceeds supply to persist through 2030&quot;.\nOn 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x.\nOn 18 November it returned with Micron at &quot;Forward PE of 4&quot; and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: &quot;you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl&quot;. On the other side, commenters cited long-term agreements booked to about 2030.\nOn 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that &quot;no longer cyclical&quot; is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared.\nOn 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended &quot;priced in&quot; with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked).\nOn 29 November SanDisk at &quot;PE of just 5&quot; drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits &quot;sometimes for years before the cycle rolls over&quot;. A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt.\nOn 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked.\nOn 8 December SanDisk came back at a forward P/E of about 3, and one reply added a quick test: against a trailing 5.5, that multiple needs earnings to grow about 83%, so flat earnings put it back at 5.5x. The same run produced a related method for any forward multiple: split its change into the 12-month window rolling into the next year and real revisions to a fixed year.</p>",
+          "text": "Whether a low forward P/E makes a chipmaker cheap. Raised on 6 November after the sell-off, when a 296-point post called Nvidia a bargain at \"~13x\" forward earnings and another called SK hynix cheap at 2.5x. The answer worth keeping is about the cycle: for a cyclical business the multiple is lowest at peak earnings, so the question is where the earnings cycle tops, not what today's multiple is. One commenter says supply is the signal to watch: new memory fabs, which another commenter says Samsung and SK hynix bring online in 2028. SK hynix's own Q3 2026 release says it \"expects the structure in which demand exceeds supply to persist through 2030\". On 9 November the same argument came back as a research-shop memo on Micron at 3.6x forward earnings. The sub dismissed the memo as AI-generated. One reply pushed back on the numbers: a 40% fall in earnings would still leave Micron at about 6.3x. On 18 November it returned with Micron at \"Forward PE of 4\" and SK hynix at 1.9x after adjusting for cash and debt. The best addition was an analogy: \"you wouldn't value a hotel near the arena based on the nightly rates it gets during the Super Bowl\". On the other side, commenters cited long-term agreements booked to about 2030. On 22 November a Micron pitch put the stock down 51% since June and argued long-term contracts change the cycle; its top reply was the old one that \"no longer cyclical\" is heard every few years, and a second reply said that at under 4 times forward earnings with earnings locked in, calling the top is probably wrong. A separate thread added that Google's P/E of about 14 is flattered by one-time gains on its stakes, so a low multiple needs adjusting before it is compared. On 26 November a SK hynix post put enterprise value at 1.18 times 2027 operating profit on consensus estimates; replies said forward estimates are doubted at a cycle peak and that cash flow through a whole cycle matters more, and one reader said long-term agreements cover more than half of 2027 and 2028 capacity. A Micron author defended \"priced in\" with a reverse DCF that implies revenue shrinking about 9.8% a year for ten years (his figure, unchecked). On 29 November SanDisk at \"PE of just 5\" drew 121 comments. The best addition: forward P/E is not a leading indicator, because Micron's has sat in single digits \"sometimes for years before the cycle rolls over\". A separate post set out a normalization method: price against through-cycle earnings, then capacity, inventory, product pricing and debt. On 2 December the Micron version came back with nothing new; one reply said Micron can start buybacks from 9 December, which was not checked. On 8 December SanDisk came back at a forward P/E of about 3, and one reply added a quick test: against a trailing 5.5, that multiple needs earnings to grow about 83%, so flat earnings put it back at 5.5x. The same run produced a related method for any forward multiple: split its change into the 12-month window rolling into the next year and real revisions to a fixed year. Single source each · a debate, not a finding; the SK hynix quote is Verified against its Q3 2026 results · 2026-12-08",
           "status": "single-source",
-          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-12-02</p>",
-          "updated": "2026-12-02",
+          "status_html": "<p>Single source each · a debate, not a finding; the SK hynix quote is <strong>Verified</strong> against <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 results</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "news.skhynix.com"
           ],
@@ -5796,11 +6096,11 @@
         },
         {
           "headline": "<strong>&quot;AI losers&quot; in data and information businesses</strong>",
-          "html": "<p><strong>&quot;AI losers&quot; in data and information businesses</strong> (Wolters Kluwer, RELX, Intuit, S&amp;P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who &quot;absolutely hate them to the bone ... but they don't leave&quot;.</p>",
-          "text": "\"AI losers\" in data and information businesses (Wolters Kluwer, RELX, Intuit, S&P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who \"absolutely hate them to the bone ... but they don't leave\". Single source either way; the Burry purchase is Reported, from Stocktwits · 2026-11-18",
+          "html": "<p><strong>&quot;AI losers&quot; in data and information businesses</strong> (Wolters Kluwer, RELX, Intuit, S&amp;P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who &quot;absolutely hate them to the bone ... but they don't leave&quot;. On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted.</p>",
+          "text": "\"AI losers\" in data and information businesses (Wolters Kluwer, RELX, Intuit, S&P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who \"absolutely hate them to the bone ... but they don't leave\". On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted. Single source either way; the Burry purchase is Reported, from Stocktwits · 2026-12-08",
           "status": "single-source",
-          "status_html": "<p>Single source either way; the Burry purchase is Reported, from <a href=\"https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-adobe-and-mercado-libre-exits-orcl-cat-puts/cNbJcE0R9gK\" target=\"_blank\" rel=\"noopener noreferrer\">Stocktwits</a> · 2026-11-18</p>",
-          "updated": "2026-11-18",
+          "status_html": "<p>Single source either way; the Burry purchase is Reported, from <a href=\"https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-adobe-and-mercado-libre-exits-orcl-cat-puts/cNbJcE0R9gK\" target=\"_blank\" rel=\"noopener noreferrer\">Stocktwits</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "stocktwits.com"
           ],
