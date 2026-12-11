@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "meta": {
     "feed": "valueinvesting",
     "title": "Value Investing Digest",
@@ -21,6 +21,282 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-11",
+      "title": "Value investing digest",
+      "intro_html": "<p>Nvidia's late 10-Q filled the sub this run, with two threads asking whether to buy now that the filing is out, and one asking how to value suppliers whose customers still need financing. Broadcom, Costco and Adobe all reported, and Adobe's guidance drew a Barron's repost calling it a &quot;boring value stock&quot;. The most useful post was a small one testing whether insider buying still predicts returns. Berkshire filed nothing and announced nothing new.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A member tested 17 years of Form 4 purchases and found that &quot;opportunistic&quot; insider buying no longer beat similar-size stocks.</strong>",
+              "html": "<p><strong>A member tested 17 years of Form 4 purchases and found that &quot;opportunistic&quot; insider buying no longer beat similar-size stocks.</strong> The sub treats insider buying as one of its few settled signals, and this post ran the best-known academic version of it on newer data, with rules written down before the test.</p>\n<ul>\n<li><strong>Why it matters:</strong> Insider buying is cited as a reason to buy in nearly every pitch here. The post and its replies give a stricter way to read a Form 4: count only code P (cash bought on the open market), check the 10b5-1 box that Form 4s have carried since 2023, separate officers and directors from large outside holders, and ask what the purchase is worth against the buyer's pay and wealth.</li>\n<li><strong>What to watch:</strong> The poster treats the one group that looked better as something to test again, not a finding. A reply asked for CFO purchases, and the poster ran it in the thread.</li>\n<li><strong>Numbers:</strong> As posted: about 560,000 open-market purchases on Form 4 from 2009 to 2026. Following Cohen, Malloy and Pomorski (2012), the poster split insiders into &quot;routine&quot; and &quot;opportunistic&quot; traders. From 2012 to mid-2026, stocks with an opportunistic purchase filed that month (about 50 a month) did worse than same-size stocks over the next month, by 0.36% (90% range −0.69% to −0.03%). They came out about even over three months. Over a year, officers' and directors' opportunistic buys beat same-size stocks by about 2 points, but &quot;with 24 numbers in the table about two should look good by chance&quot;. CFO buys beat CEO buys by 0.7 points over 12 months, with a 90% range of −1.4 to +2.6.</li>\n<li><strong>Caveats:</strong> One member's backtest. The data source, the code and the table were not shared, and none of it was reproduced. The poster says a CEO who buys after a bad quarter to calm the market still counts as &quot;opportunistic&quot;. Another member said a similar test on the TSX found &quot;slight outperformance, but I mean slight&quot;. Others said cluster buying, or a buy that is large against the insider's net worth, matters more than any single purchase.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhp95t/\" target=\"_blank\" rel=\"noopener noreferrer\">the thread</a></li>\n</ul>",
+              "text": "A member tested 17 years of Form 4 purchases and found that \"opportunistic\" insider buying no longer beat similar-size stocks. The sub treats insider buying as one of its few settled signals, and this post ran the best-known academic version of it on newer data, with rules written down before the test. Why it matters: Insider buying is cited as a reason to buy in nearly every pitch here. The post and its replies give a stricter way to read a Form 4: count only code P (cash bought on the open market), check the 10b5-1 box that Form 4s have carried since 2023, separate officers and directors from large outside holders, and ask what the purchase is worth against the buyer's pay and wealth. What to watch: The poster treats the one group that looked better as something to test again, not a finding. A reply asked for CFO purchases, and the poster ran it in the thread. Numbers: As posted: about 560,000 open-market purchases on Form 4 from 2009 to 2026. Following Cohen, Malloy and Pomorski (2012), the poster split insiders into \"routine\" and \"opportunistic\" traders. From 2012 to mid-2026, stocks with an opportunistic purchase filed that month (about 50 a month) did worse than same-size stocks over the next month, by 0.36% (90% range −0.69% to −0.03%). They came out about even over three months. Over a year, officers' and directors' opportunistic buys beat same-size stocks by about 2 points, but \"with 24 numbers in the table about two should look good by chance\". CFO buys beat CEO buys by 0.7 points over 12 months, with a 90% range of −1.4 to +2.6. Caveats: One member's backtest. The data source, the code and the table were not shared, and none of it was reproduced. The poster says a CEO who buys after a bad quarter to calm the market still counts as \"opportunistic\". Another member said a similar test on the TSX found \"slight outperformance, but I mean slight\". Others said cluster buying, or a buy that is large against the insider's net worth, matters more than any single purchase. Read next: the thread Single source · a method thread; the results are one member's and unchecked",
+              "status": "single-source",
+              "status_html": "<p>Single source · a method thread; the results are one member's and unchecked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Filings and insider moves",
+          "category": "filings",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Nvidia's filings say its control environment failed and that its 10-K's internal-control conclusion &quot;should no longer be relied upon&quot;, while the sub's top replies said nothing underlying had changed.</strong>",
+              "html": "<p><strong>Nvidia's filings say its control environment failed and that its 10-K's internal-control conclusion &quot;should no longer be relied upon&quot;, while the sub's top replies said nothing underlying had changed.</strong> Nvidia filed its Q3 10-Q on 9 December, after a late-filing notice on 4 December. That notice says Nvidia found material weaknesses in internal control, including that it &quot;did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top&quot;. It also says the weaknesses &quot;did not result in a misstatement&quot; of past results. The board reinstated Jensen Huang as CEO on 22 November, and an 8-K of 9 December cut his base salary to $1. In the 362-comment thread, the 70-point top reply said &quot;Nothing underlying changed&quot; and &quot;they rehired the CEO&quot;. The 101-point answer to it named scrutiny of indirect shipments to China. In the &quot;too big to fail&quot; thread, one member quoted the 10-Q's material-weakness language. Another said long-term debt is &quot;around $32B, up from like $8.5B&quot; and set it against &quot;about $48B of operating cash flow&quot; for the quarter, and a reply pointed to backstops and guarantees outside the balance sheet. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhjkj5/\" target=\"_blank\" rel=\"noopener noreferrer\">10-Q thread</a>, <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhf9bk/\" target=\"_blank\" rel=\"noopener noreferrer\">too-big-to-fail thread</a></p>",
+              "text": "Nvidia's filings say its control environment failed and that its 10-K's internal-control conclusion \"should no longer be relied upon\", while the sub's top replies said nothing underlying had changed. Nvidia filed its Q3 10-Q on 9 December, after a late-filing notice on 4 December. That notice says Nvidia found material weaknesses in internal control, including that it \"did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top\". It also says the weaknesses \"did not result in a misstatement\" of past results. The board reinstated Jensen Huang as CEO on 22 November, and an 8-K of 9 December cut his base salary to $1. In the 362-comment thread, the 70-point top reply said \"Nothing underlying changed\" and \"they rehired the CEO\". The 101-point answer to it named scrutiny of indirect shipments to China. In the \"too big to fail\" thread, one member quoted the 10-Q's material-weakness language. Another said long-term debt is \"around $32B, up from like $8.5B\" and set it against \"about $48B of operating cash flow\" for the quarter, and a reply pointed to backstops and guarantees outside the balance sheet. 10-Q thread , too-big-to-fail thread Verified for the material weaknesses and the 10-K conclusion against the NT 10-Q of 4 December 2026 , for the reinstatement against the 8-K of 23 November and for the salary against the 8-K of 9 December . Also Verified against the 10-Q : revenue of $115,844 million, net income of $65,287 million and diluted EPS of $2.70, as one reply gave them; and long-term debt of $32,371 million against $8,468 million (including the current portion) in January. The 10-Q's own Item 4 was too long for the fetch tool to reach, and the $48 billion cash-flow figure was not checked",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the material weaknesses and the 10-K conclusion against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the NT 10-Q of 4 December 2026</a>, for the reinstatement against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 23 November</a> and for the salary against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 9 December</a>. Also Verified against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 10-Q</a>: revenue of $115,844 million, net income of $65,287 million and diluted EPS of $2.70, as one reply gave them; and long-term debt of $32,371 million against $8,468 million (including the current portion) in January. The 10-Q's own Item 4 was too long for the fetch tool to reach, and the $48 billion cash-flow figure was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Stock pitches",
+          "category": "pitches",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Broadcom (AVGO): a post-earnings pitch says 16 times next year's earnings is cheap, and the best reply checked the guarantees against cash flow.</strong>",
+              "html": "<p><strong>Broadcom (AVGO): a post-earnings pitch says 16 times next year's earnings is cheap, and the best reply checked the guarantees against cash flow.</strong> As posted, at about $316: about 27 times FY26 adjusted EPS, about 16 times FY27 consensus, and FY27 AI revenue guided to about $125 billion, up from about $115 billion. The poster names the main risk: Broadcom guarantees the resale value of hardware leased to two AI labs, &quot;$1.5B today&quot; and expected to reach &quot;~$50B by the end of FY27&quot;. The most useful reply said free cash flow after stock pay &quot;was about $37B last year&quot;, so the $50 billion is &quot;more than all of it&quot;. Another asked what cash conversion looks like if customers still order but deployment slips a year. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhzve0/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Broadcom (AVGO): a post-earnings pitch says 16 times next year's earnings is cheap, and the best reply checked the guarantees against cash flow. As posted, at about $316: about 27 times FY26 adjusted EPS, about 16 times FY27 consensus, and FY27 AI revenue guided to about $125 billion, up from about $115 billion. The poster names the main risk: Broadcom guarantees the resale value of hardware leased to two AI labs, \"$1.5B today\" and expected to reach \"~$50B by the end of FY27\". The most useful reply said free cash flow after stock pay \"was about $37B last year\", so the $50 billion is \"more than all of it\". Another asked what cash conversion looks like if customers still order but deployment slips a year. source Verified against Broadcom's Q4 FY2026 release : Q4 revenue of $35.4 billion, up 97%; AI semiconductor revenue of $22.3 billion, up 245%; Q1 guidance of about $38.7 billion, with $26.0 billion of AI; FY2026 free cash flow of $45,281 million; a $0.72 dividend and a $20 billion buyback through 31 December 2027. The $125 billion FY27 outlook and the guarantee figures are not in the release and are Single source; the multiples are as posted",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom's Q4 FY2026 release</a>: Q4 revenue of $35.4 billion, up 97%; AI semiconductor revenue of $22.3 billion, up 245%; Q1 guidance of about $38.7 billion, with $26.0 billion of AI; FY2026 free cash flow of $45,281 million; a $0.72 dividend and a $20 billion buyback through 31 December 2027. The $125 billion FY27 outlook and the guarantee figures are not in the release and are Single source; the multiples are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Barco (BAR, Brussels): a pitch puts intrinsic value at €13.60 against €5.35, on the bet that cinema revenue doubles.</strong>",
+              "html": "<p><strong>Barco (BAR, Brussels): a pitch puts intrinsic value at €13.60 against €5.35, on the bet that cinema revenue doubles.</strong> As posted: a P/E of 10, and free cash flow of −€36.7 million in H1 2026 against +€21.4 million a year earlier, mostly from a €57.5 million rise in inventory. The only reply was a table of figures from an unnamed data source: revenue growth of −4.02% over one year and −5.71% over three, operating margin of 5.99% and return on invested capital of 6.23%. Nobody tested the cinema-growth assumption the DCF rests on. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yi8jo3/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Barco (BAR, Brussels): a pitch puts intrinsic value at €13.60 against €5.35, on the bet that cinema revenue doubles. As posted: a P/E of 10, and free cash flow of −€36.7 million in H1 2026 against +€21.4 million a year earlier, mostly from a €57.5 million rise in inventory. The only reply was a table of figures from an unnamed data source: revenue growth of −4.02% over one year and −5.71% over three, operating margin of 5.99% and return on invested capital of 6.23%. Nobody tested the cinema-growth assumption the DCF rests on. source Single source · a pitch is one member's argument; no Barco report was opened",
+              "status": "single-source",
+              "status_html": "<p>Single source · a pitch is one member's argument; no Barco report was opened</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Process and valuation method",
+          "category": "process",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Two replies on Nvidia's suppliers gave a way to read a backlog when customers still need financing.</strong>",
+              "html": "<p><strong>Two replies on Nvidia's suppliers gave a way to read a backlog when customers still need financing.</strong> The post asks how to value Nvidia and Caterpillar if their data-centre demand depends on customers raising debt. One reply split the backlog into &quot;funded orders, conditional commitments, and announcements&quot;, with a later delivery date for the second group. Another named receivables as the test: Nvidia's &quot;went from $38B to $81B this year, a lot faster than sales&quot;, so trust the demand number again &quot;once those bills turn into cash&quot;. The post says Nscale is ramping down its West Virginia site because financing for its Anthropic deal is not secured; see Unverified below. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhxuq9/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Two replies on Nvidia's suppliers gave a way to read a backlog when customers still need financing. The post asks how to value Nvidia and Caterpillar if their data-centre demand depends on customers raising debt. One reply split the backlog into \"funded orders, conditional commitments, and announcements\", with a later delivery date for the second group. Another named receivables as the test: Nvidia's \"went from $38B to $81B this year, a lot faster than sales\", so trust the demand number again \"once those bills turn into cash\". The post says Nscale is ramping down its West Virginia site because financing for its Anthropic deal is not secured; see Unverified below. source Verified for receivables of $81,033 million against $38,466 million in January, and for $32 billion of neocloud cloud-service commitments, against the 10-Q . The post's figure for these is Reuters' $32 billion; the 10-Q's general cloud-service line is $28 billion",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for receivables of $81,033 million against $38,466 million in January, and for $32 billion of neocloud cloud-service commitments, against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 10-Q</a>. The post's figure for these is Reuters' $32 billion; the 10-Q's general cloud-service line is $28 billion</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An Alphabet DCF at $262 drew the usual correction: take the SpaceX gains out of earnings first.</strong>",
+              "html": "<p><strong>An Alphabet DCF at $262 drew the usual correction: take the SpaceX gains out of earnings first.</strong> As posted: a 9.65% WACC and 3% terminal growth give fair value of $332, at 17.5 times 2027 earnings. The top replies said unrealized SpaceX gains inflate earnings, &quot;After SpaceX, goog has ANT to consider&quot;, and on operating income the stock is &quot;almost exactly at its current price&quot; if earnings grow 10% a year. Another reply questioned using 25 times earnings with &quot;the risk free rate&quot; at 5%. This is the adjustment the Tracker records for Amazon and Alphabet. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yic4k3/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "An Alphabet DCF at $262 drew the usual correction: take the SpaceX gains out of earnings first. As posted: a 9.65% WACC and 3% terminal growth give fair value of $332, at 17.5 times 2027 earnings. The top replies said unrealized SpaceX gains inflate earnings, \"After SpaceX, goog has ANT to consider\", and on operating income the stock is \"almost exactly at its current price\" if earnings grow 10% a year. Another reply questioned using 25 times earnings with \"the risk free rate\" at 5%. This is the adjustment the Tracker records for Amazon and Alphabet. source Single source · the DCF inputs and replies are as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · the DCF inputs and replies are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>On Costco at &quot;51 PE&quot;, one reply set out the P/E range Berkshire bought and sold it at.</strong>",
+              "html": "<p><strong>On Costco at &quot;51 PE&quot;, one reply set out the P/E range Berkshire bought and sold it at.</strong> That reply said Berkshire held Costco from 2000 to 2020 at P/Es of about 18 to 38, bought the bulk after a 2020 earnings miss at 25 to 33, and sold at about 38. It said the price reflects &quot;a 20 years duration of abnormal growth&quot;, and suggested waiting for an earnings miss. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhwx9p/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "On Costco at \"51 PE\", one reply set out the P/E range Berkshire bought and sold it at. That reply said Berkshire held Costco from 2000 to 2020 at P/Es of about 18 to 38, bought the bulk after a 2020 earnings miss at 25 to 33, and sold at about 38. It said the price reflects \"a 20 years duration of abnormal growth\", and suggested waiting for an earnings miss. source Verified for Q1 FY2027 against Costco's release of 10 December 2026 and its slides : net sales of $74.36 billion, up 12.7%; diluted EPS of $5.66, including a $0.26 tariff-refund benefit; 84.6 million paid memberships, up 4.0%; renewal rates of 92.4% in the US and Canada and 90.0% worldwide. The P/E and the Berkshire history are Single source",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for Q1 FY2027 against <a href=\"https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Costco's release of 10 December 2026</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9928-k121026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its slides</a>: net sales of $74.36 billion, up 12.7%; diluted EPS of $5.66, including a $0.26 tariff-refund benefit; 84.6 million paid memberships, up 4.0%; renewal rates of 92.4% in the US and Canada and 90.0% worldwide. The P/E and the Berkshire history are Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Market and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Adobe guided to about 3% ARR growth for fiscal 2027, and a Barron's column says it should run as a cash-returning value stock.</strong>",
+              "html": "<p><strong>Adobe guided to about 3% ARR growth for fiscal 2027, and a Barron's column says it should run as a cash-returning value stock.</strong> The column, reposted in full, argues Adobe should keep its free-cash-flow margin high and keep buying back shares. It credits Adobe with a 14.5% free cash flow yield and an 8.5% cut to average share count in fiscal 2027. The top reply called it &quot;a fair business at a wonderful or perhaps just good price&quot;. A former holder said they sold because companies are cutting software budgets to pay for AI. Another member called that anecdote, saying their 20,000-person employer pays $1,500 a seat and would not cut it. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yi3ok1/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Adobe guided to about 3% ARR growth for fiscal 2027, and a Barron's column says it should run as a cash-returning value stock. The column, reposted in full, argues Adobe should keep its free-cash-flow margin high and keep buying back shares. It credits Adobe with a 14.5% free cash flow yield and an 8.5% cut to average share count in fiscal 2027. The top reply called it \"a fair business at a wonderful or perhaps just good price\". A former holder said they sold because companies are cutting software budgets to pay for AI. Another member called that anecdote, saying their 20,000-person employer pays $1,500 a seat and would not cut it. source Verified against Adobe's Q4 FY2026 release : FY2027 revenue target of $27.90–28.10 billion, ending ARR growth of about 3% (after 9.5% in FY2026), non-GAAP EPS of $28.00–28.20 on about 365 million diluted shares, and FY2026 operating cash flow of $10.45 billion. The 14.5% yield and the 8.5% share-count cut are Barron's figures and were not checked",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe's Q4 FY2026 release</a>: FY2027 revenue target of $27.90–28.10 billion, ending ARR growth of about 3% (after 9.5% in FY2026), non-GAAP EPS of $28.00–28.20 on about 365 million diluted shares, and FY2026 operating cash flow of $10.45 billion. The 14.5% yield and the 8.5% share-count cut are Barron's figures and were not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Uber hit a 52-week low, and two replies quoted its Q3 call on how much it will spend on robotaxis.</strong>",
+              "html": "<p><strong>Uber hit a 52-week low, and two replies quoted its Q3 call on how much it will spend on robotaxis.</strong> One said management expects third-party capital to finance self-driving fleets in the long term, with a &quot;$10bn milestone-based commitment&quot; and about 2,000 vehicles by 2027. Another quoted the CEO's ranking of uses of capital: organic growth, then that commitment, then M&amp;A and buybacks, with M&amp;A pulled back. That reply warned against counting the full amount as cash for shareholders. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhbyw4/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Uber hit a 52-week low, and two replies quoted its Q3 call on how much it will spend on robotaxis. One said management expects third-party capital to finance self-driving fleets in the long term, with a \"$10bn milestone-based commitment\" and about 2,000 vehicles by 2027. Another quoted the CEO's ranking of uses of capital: organic growth, then that commitment, then M&A and buybacks, with M&A pulled back. That reply warned against counting the full amount as cash for shareholders. source Single source · the call quotes were not checked against a transcript",
+              "status": "single-source",
+              "status_html": "<p>Single source · the call quotes were not checked against a transcript</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "A homebuilder post (BLDR &quot;down over 70%&quot;, Berkshire&#x27;s Lennar buying as the model) got mostly cautious agreement.",
+              "html": "<p>A homebuilder post (BLDR &quot;down over 70%&quot;, Berkshire's Lennar buying as the model) got mostly cautious agreement. The best reply said there is no shortage of supply, but of buyers who &quot;dont want to step into something priced for 3% while paying for 7%&quot;. Another pointed to D.R. Horton going nowhere from 2007 to 2012.</p>",
+              "text": "A homebuilder post (BLDR \"down over 70%\", Berkshire's Lennar buying as the model) got mostly cautious agreement. The best reply said there is no shortage of supply, but of buyers who \"dont want to step into something priced for 3% while paying for 7%\". Another pointed to D.R. Horton going nowhere from 2007 to 2012.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Asked where the value is, members named Toyota, Samsung Electronics, NU, Grab and IHI, a medical-devices fund, and called Adobe a trap.",
+              "html": "<p>Asked where the value is, members named Toyota, Samsung Electronics, NU, Grab and IHI, a medical-devices fund, and called Adobe a trap. One reply: &quot;the cheap stuff is cheap for a reason, usually a debt reason&quot;.</p>",
+              "text": "Asked where the value is, members named Toyota, Samsung Electronics, NU, Grab and IHI, a medical-devices fund, and called Adobe a trap. One reply: \"the cheap stuff is cheap for a reason, usually a debt reason\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The Buffett mega-thread is still the top post, at 757 points.",
+              "html": "<p>The Buffett mega-thread is still the top post, at 757 points.</p>",
+              "text": "The Buffett mega-thread is still the top post, at 757 points.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The supplier post says Nscale &quot;said it was ramping down its West Virginia site&quot; because financing for its roughly $45 billion Anthropic deal is not secured.</strong>",
+              "html": "<p><strong>The supplier post says Nscale &quot;said it was ramping down its West Virginia site&quot; because financing for its roughly $45 billion Anthropic deal is not secured.</strong> A search found coverage up to mid-November saying Nscale had not secured binding financing and that Nvidia was in talks to guarantee its debt. It found nothing on a ramp-down. The post's market moves (Caterpillar −7.8%, Nebius almost −10%, Nvidia −5.5%) were not checked. <a href=\"https://www.reddit.com/r/ValueInvesting/comments/1yhxuq9/\" target=\"_blank\" rel=\"noopener noreferrer\">source</a>, <a href=\"https://www.vktr.com/ai-market/nscale-says-it-needs-more-financing-to-deliver-on-446b-anthropic-deal/\" target=\"_blank\" rel=\"noopener noreferrer\">coverage of the financing gap</a></p>",
+              "text": "The supplier post says Nscale \"said it was ramping down its West Virginia site\" because financing for its roughly $45 billion Anthropic deal is not secured. A search found coverage up to mid-November saying Nscale had not secured binding financing and that Nvidia was in talks to guarantee its debt. It found nothing on a ramp-down. The post's market moves (Caterpillar −7.8%, Nebius almost −10%, Nvidia −5.5%) were not checked. source , coverage of the financing gap Unconfirmed · searched press coverage; no Nscale statement found",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched press coverage; no Nscale statement found</p>",
+              "updated": null,
+              "sources": [
+                "r/ValueInvesting",
+                "vktr.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> ValueInvesting (24 posts in the scan; twelve opened).",
+              "html": "<p><strong>Read:</strong> ValueInvesting (24 posts in the scan; twelve opened). Skipped: the Buffett mega-thread and the weekly megathread; the IBM-and-Buffett nostalgia post and the Buffett classes question; Mr. Market, &quot;Did people expect too much from AI&quot; and the US-versus-international value question, which had no checkable argument; the 5N Plus and SMCI posts, which had no replies to test them; the Verisk link post, which had no body; a DCA question about one member's own position; two posts promoting the posters' own tools. <strong>Sources checked:</strong> Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool because direct requests need approval in this unattended run. The latest filing is from 19 November and the latest news item from 1 December.</p>",
+              "text": "Read: ValueInvesting (24 posts in the scan; twelve opened). Skipped: the Buffett mega-thread and the weekly megathread; the IBM-and-Buffett nostalgia post and the Buffett classes question; Mr. Market, \"Did people expect too much from AI\" and the US-versus-international value question, which had no checkable argument; the 5N Plus and SMCI posts, which had no replies to test them; the Verisk link post, which had no body; a DCA question about one member's own position; two posts promoting the posters' own tools. Sources checked: Berkshire's EDGAR filing list and 2026 news page, read through a fetch tool because direct requests need approval in this unattended run. The latest filing is from 19 November and the latest news item from 1 December.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none from Berkshire.",
+              "html": "<p><strong>Announced, not discussed:</strong> none from Berkshire. Nvidia's reinstatement of Huang on 22 November came before the last entry but is first recorded here, in the Nvidia item above.</p>",
+              "text": "Announced, not discussed: none from Berkshire. Nvidia's reinstatement of Huang on 22 November came before the last entry but is first recorded here, in the Nvidia item above. Verified against Berkshire's EDGAR filing list and 2026 news page",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's EDGAR filing list and 2026 news page</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no terms.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no terms.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no terms.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>No story but the insider-buying test passed the Must know test.</strong>",
+              "html": "<p><strong>No story but the insider-buying test passed the Must know test.</strong> The Nvidia filing corrects what the sub said, but it is not a notable investor's filed move, a buyback or a deal, so it leads the filings section instead.</p>",
+              "text": "No story but the insider-buying test passed the Must know test. The Nvidia filing corrects what the sub said, but it is not a notable investor's filed move, a buyback or a deal, so it leads the filings section instead.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "Value investing digest",
@@ -5690,25 +5966,12 @@
           "due_label": "trading \"expected to begin\", per Anthropic's FWP"
         },
         {
-          "headline": "<strong>Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026.</strong>",
-          "html": "<p><strong>Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026.</strong> About $13.3 billion in total, record date 24 November and paid 4 December; the buyback runs to November 2030 and replaces the 2023 program, under which $3.1 billion had been used. The sub's open question is why a company at roughly 47–50x earnings returns cash rather than reinvests it, and whether buybacks at that multiple add value.</p>",
-          "text": "Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026. About $13.3 billion in total, record date 24 November and paid 4 December; the buyback runs to November 2030 and replaces the 2023 program, under which $3.1 billion had been used. The sub's open question is why a company at roughly 47–50x earnings returns cash rather than reinvests it, and whether buybacks at that multiple add value. Verified against Costco's release ; the multiples are as posted · 2026-11-12",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Declares-30-Special-Cash-Dividend-and-Reauthorizes-Stock-Repurchase-Program/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Costco's release</a>; the multiples are as posted · 2026-11-12</p>",
-          "updated": "2026-11-12",
-          "sources": [
-            "investor.costco.com"
-          ],
-          "due": "2026-12-04",
-          "due_label": "special dividend payable, as announced"
-        },
-        {
           "headline": "<strong>Broadcom's financing for OpenAI chips, reported at more than $50 billion and targeted to close by year end.</strong>",
-          "html": "<p><strong>Broadcom's financing for OpenAI chips, reported at more than $50 billion and targeted to close by year end.</strong> The sub's open question is whether the debt sits on Broadcom's books or in a separate vehicle that Broadcom guarantees.</p>",
-          "text": "Broadcom's financing for OpenAI chips, reported at more than $50 billion and targeted to close by year end. The sub's open question is whether the debt sits on Broadcom's books or in a separate vehicle that Broadcom guarantees. Reported, from coverage of the WSJ report ; talks described as early · 2026-10-08",
+          "html": "<p><strong>Broadcom's financing for OpenAI chips, reported at more than $50 billion and targeted to close by year end.</strong> The sub's open question is whether the debt sits on Broadcom's books or in a separate vehicle that Broadcom guarantees. On 11 December a post-earnings pitch said Broadcom guarantees the resale value of hardware leased to two AI lab customers, &quot;$1.5B today&quot; and expected to reach &quot;~$50B by the end of FY27&quot;; a reply set that against free cash flow after stock pay of &quot;about $37B&quot;. Neither figure is in Broadcom's Q4 release.</p>",
+          "text": "Broadcom's financing for OpenAI chips, reported at more than $50 billion and targeted to close by year end. The sub's open question is whether the debt sits on Broadcom's books or in a separate vehicle that Broadcom guarantees. On 11 December a post-earnings pitch said Broadcom guarantees the resale value of hardware leased to two AI lab customers, \"$1.5B today\" and expected to reach \"~$50B by the end of FY27\"; a reply set that against free cash flow after stock pay of \"about $37B\". Neither figure is in Broadcom's Q4 release. Reported, from coverage of the WSJ report ; talks described as early; the guarantee figures are Single source · 2026-12-11",
           "status": "reported",
-          "status_html": "<p>Reported, from <a href=\"https://finance.yahoo.com/technology/ai/articles/broadcom-arranging-50-billion-openai-060941579.html\" target=\"_blank\" rel=\"noopener noreferrer\">coverage of the WSJ report</a>; talks described as early · 2026-10-08</p>",
-          "updated": "2026-10-08",
+          "status_html": "<p>Reported, from <a href=\"https://finance.yahoo.com/technology/ai/articles/broadcom-arranging-50-billion-openai-060941579.html\" target=\"_blank\" rel=\"noopener noreferrer\">coverage of the WSJ report</a>; talks described as early; the guarantee figures are Single source · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "Yahoo Finance"
           ],
@@ -5863,12 +6126,12 @@
           "due_label": null
         },
         {
-          "headline": "<strong>Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO.</strong>",
-          "html": "<p><strong>Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO.</strong> On 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to &quot;the search for a new chief executive officer&quot; and &quot;the ongoing investigation by an independent committee&quot;. It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees.</p>",
-          "text": "Nvidia's CEO transition: Jensen Huang resigned on 11 November 2026, and CFO Colette Kress is interim CEO. On 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to \"the search for a new chief executive officer\" and \"the ongoing investigation by an independent committee\". It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees. Verified for the resignation, the interim CEO and the chair against the 8-K filed 12 November 2026 and its press release , and for the Q3 figures against the Q3 CFO commentary ; the investigation and the Powell report are Reported, from CNBC and CNBC on 11 November · 2026-11-18",
+          "headline": "<strong>Nvidia reinstated Jensen Huang as CEO on 22 November 2026, eleven days after he resigned, and has since reported material weaknesses in its internal control.</strong>",
+          "html": "<p><strong>Nvidia reinstated Jensen Huang as CEO on 22 November 2026, eleven days after he resigned, and has since reported material weaknesses in its internal control.</strong> As filed: the board reinstated him &quot;effective immediately&quot; on 22 November, and Kress continues as CFO. An 8-K of 9 December cut his base salary to $1 and gave Kress a $250,000 stipend and a $20 million RSU grant for her time as interim CEO. A late-filing notice of 4 December says Nvidia determined on 3 December that it has material weaknesses in internal control, including a failure to &quot;set an appropriate tone at the top&quot;. It also says the 10-K's internal-control conclusion, PwC's report on it, and the disclosure-control conclusions in the Q1 and Q2 10-Qs &quot;should no longer be relied upon&quot;. It says the weaknesses &quot;did not result in a misstatement&quot; of past results. The Q3 10-Q followed on 9 December. On 11 December the sub's top replies read the 10-Q as clearing the air; the open items are remediation of the weaknesses and the House committees' request. Earlier history: on 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to &quot;the search for a new chief executive officer&quot; and &quot;the ongoing investigation by an independent committee&quot;. It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees. The 10-Q gives receivables of $81,033 million against $38,466 million in January, long-term debt of $32,371 million against $8,468 million, and $32 billion of neocloud cloud-service commitments.</p>",
+          "text": "Nvidia reinstated Jensen Huang as CEO on 22 November 2026, eleven days after he resigned, and has since reported material weaknesses in its internal control. As filed: the board reinstated him \"effective immediately\" on 22 November, and Kress continues as CFO. An 8-K of 9 December cut his base salary to $1 and gave Kress a $250,000 stipend and a $20 million RSU grant for her time as interim CEO. A late-filing notice of 4 December says Nvidia determined on 3 December that it has material weaknesses in internal control, including a failure to \"set an appropriate tone at the top\". It also says the 10-K's internal-control conclusion, PwC's report on it, and the disclosure-control conclusions in the Q1 and Q2 10-Qs \"should no longer be relied upon\". It says the weaknesses \"did not result in a misstatement\" of past results. The Q3 10-Q followed on 9 December. On 11 December the sub's top replies read the 10-Q as clearing the air; the open items are remediation of the weaknesses and the House committees' request. Earlier history: on 8 November the board opened an independent investigation into Huang's ties to a MegaSpeed executive, whom U.S. intelligence reportedly says passed information to Beijing, and said it had confidence in him. On 11 November it accepted his resignation as President, CEO and director, effective immediately, after the New York Times reported a second relationship, with Kimberly Powell, Nvidia's vice president of healthcare. Kress, CFO since 2013, also stays CFO. Harvey C. Jones, a director since 1993, became the board's first chair. A search for a permanent CEO covers internal and external candidates. The 8-K gives no reason and says nothing on severance or equity. The House committees' request for Huang to appear, proposed for 18 November, is still outstanding. The sub's open question has shifted from whether the investigation reaches cash flows to whether key engineers follow Huang out, and who succeeds him. On 15 November commenters claimed, without a source, that Kress clashed with Huang over circular financing and will scale it back; a search found nothing to support that. Q3 results came out on 17 November as scheduled. The CFO commentary's forward-looking statements still refer to \"the search for a new chief executive officer\" and \"the ongoing investigation by an independent committee\". It shows receivables at $81.0 billion with days sales outstanding up from 60 to 64, inventory at $39.7 billion against $31.6 billion, supply commitments at $390 billion against $279 billion, and $118.0 billion of maximum exposure under guarantees. The 10-Q gives receivables of $81,033 million against $38,466 million in January, long-term debt of $32,371 million against $8,468 million, and $32 billion of neocloud cloud-service commitments. Verified for the reinstatement against the 8-K of 23 November 2026 , for the salary against the 8-K of 9 December , for the material weaknesses against the NT 10-Q of 4 December and for the balances against the Q3 10-Q , whose Item 4 was not reached; Verified for the resignation, the interim CEO and the chair against the 8-K filed 12 November 2026 and its press release , and for the Q3 figures against the Q3 CFO commentary ; the investigation and the Powell report are Reported, from CNBC and CNBC on 11 November · 2026-12-11",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the resignation, the interim CEO and the chair against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K filed 12 November 2026</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its press release</a>, and for the Q3 figures against <a href=\"https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 CFO commentary</a>; the investigation and the Powell report are Reported, from <a href=\"https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-affair-employee.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC on 11 November</a> · 2026-11-18</p>",
-          "updated": "2026-11-18",
+          "status_html": "<p><strong>Verified</strong> for the reinstatement against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 23 November 2026</a>, for the salary against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K of 9 December</a>, for the material weaknesses against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the NT 10-Q of 4 December</a> and for the balances against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 10-Q</a>, whose Item 4 was not reached; Verified for the resignation, the interim CEO and the chair against <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K filed 12 November 2026</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its press release</a>, and for the Q3 figures against <a href=\"https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 CFO commentary</a>; the investigation and the Powell report are Reported, from <a href=\"https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-affair-employee.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC on 11 November</a> · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "SEC filing",
             "s201.q4cdn.com",
@@ -5879,11 +6142,11 @@
         },
         {
           "headline": "<strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong>",
-          "html": "<p><strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong> As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, &quot;primarily from our nonvoting preferred stock in Anthropic&quot;, inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out.</p>",
-          "text": "Mega-cap earnings include revaluation gains on private AI stakes. As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, \"primarily from our nonvoting preferred stock in Anthropic\", inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out. Verified for Amazon against its Q3 2026 10-Q ; the Alphabet adjustment and the 27x figure are Single source · 2026-12-05",
+          "html": "<p><strong>Mega-cap earnings include revaluation gains on private AI stakes.</strong> As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, &quot;primarily from our nonvoting preferred stock in Anthropic&quot;, inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out. On 11 December an Alphabet DCF at $262 drew the same correction in its top replies.</p>",
+          "text": "Mega-cap earnings include revaluation gains on private AI stakes. As filed in Amazon's Q3 2026 10-Q: $62.9 billion of upward adjustments on private equity investments in the nine months, \"primarily from our nonvoting preferred stock in Anthropic\", inside $147.6 billion of pretax income against $79.4 billion of operating income; Anthropic preferred stock carried at about $92.5 billion and convertible notes at about $146.2 billion fair value at 30 September. The 22 November entry recorded the same argument for Alphabet's SpaceX and Anthropic gains, from one commenter. The sub's answer is to value the operating business on operating income or free cash flow and add the stakes separately, at a discount. The open question is how the marks behave now that Anthropic is meant to trade publicly. On 5 December a post called Alphabet cheap at about 14.5 times trailing earnings, and the best reply put it near 27 times trailing and 20 times forward once the Anthropic and SpaceX gains are taken out. On 11 December an Alphabet DCF at $262 drew the same correction in its top replies. Verified for Amazon against its Q3 2026 10-Q ; the Alphabet adjustment and the 27x figure are Single source · 2026-12-11",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for Amazon against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 10-Q</a>; the Alphabet adjustment and the 27x figure are Single source · 2026-12-05</p>",
-          "updated": "2026-12-05",
+          "status_html": "<p><strong>Verified</strong> for Amazon against <a href=\"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q3 2026 10-Q</a>; the Alphabet adjustment and the 27x figure are Single source · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "SEC filing"
           ],
@@ -5900,6 +6163,20 @@
           "sources": [
             "retaildive.com",
             "businessofhome.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026.</strong>",
+          "html": "<p><strong>Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026.</strong> About $13.3 billion in total, record date 24 November and paid 4 December; the buyback runs to November 2030 and replaces the 2023 program, under which $3.1 billion had been used. The sub's open question is why a company at roughly 47–50x earnings returns cash rather than reinvests it, and whether buybacks at that multiple add value. Q1 fiscal 2027, reported 10 December: net sales of $74.36 billion, up 12.7%, and diluted EPS of $5.66, including a $0.26 tariff-refund benefit. The sub's reply on 11 December was &quot;Very low growth for a 51 PE&quot;.</p>",
+          "text": "Costco's $30 special dividend and new $4 billion buyback, announced 10 November 2026. About $13.3 billion in total, record date 24 November and paid 4 December; the buyback runs to November 2030 and replaces the 2023 program, under which $3.1 billion had been used. The sub's open question is why a company at roughly 47–50x earnings returns cash rather than reinvests it, and whether buybacks at that multiple add value. Q1 fiscal 2027, reported 10 December: net sales of $74.36 billion, up 12.7%, and diluted EPS of $5.66, including a $0.26 tariff-refund benefit. The sub's reply on 11 December was \"Very low growth for a 51 PE\". Verified against Costco's release and the Q1 FY2027 release ; the dividend's payment on 4 December was not checked; the multiples are as posted · 2026-12-11",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Declares-30-Special-Cash-Dividend-and-Reauthorizes-Stock-Repurchase-Program/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Costco's release</a> and <a href=\"https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q1 FY2027 release</a>; the dividend's payment on 4 December was not checked; the multiples are as posted · 2026-12-11</p>",
+          "updated": "2026-12-11",
+          "sources": [
+            "investor.costco.com",
+            "SEC filing"
           ],
           "due": null,
           "due_label": null
@@ -6059,11 +6336,11 @@
       "items": [
         {
           "headline": "<strong>Uber versus self-driving cars.</strong>",
-          "html": "<p><strong>Uber versus self-driving cars.</strong> One side says self-driving fleets need Uber's demand and its flexible driver supply. The other says Waymo and Tesla can go direct. Came back on 11 October with no new argument on either side. On 6 November a long DCF pitch argued the price already assumes the bear case. New on the bear side: if Waymo or Zoox bought Lyft, they would have their own distribution, to which a commenter replied that Lyft's network is too small. A reply also disputed the pitch's 13.5x free-cash-flow multiple, putting it nearer 19x once temporary items are removed. As filed, Q3 2026 buybacks were $750 million, against the &quot;about 50% of annual FCF&quot; the pitch says management promised. The pitch also says the €41.50-a-share Delivery Hero offer's acceptance period ended on 5 November with no result yet. On 18 November it came back with Zoox's Las Vegas deal set against Waymo's own app. The new suggestion was a measurable signal: whether Uber's take rate holds in self-driving cities compared with the others.</p>",
-          "text": "Uber versus self-driving cars. One side says self-driving fleets need Uber's demand and its flexible driver supply. The other says Waymo and Tesla can go direct. Came back on 11 October with no new argument on either side. On 6 November a long DCF pitch argued the price already assumes the bear case. New on the bear side: if Waymo or Zoox bought Lyft, they would have their own distribution, to which a commenter replied that Lyft's network is too small. A reply also disputed the pitch's 13.5x free-cash-flow multiple, putting it nearer 19x once temporary items are removed. As filed, Q3 2026 buybacks were $750 million, against the \"about 50% of annual FCF\" the pitch says management promised. The pitch also says the €41.50-a-share Delivery Hero offer's acceptance period ended on 5 November with no result yet. On 18 November it came back with Zoox's Las Vegas deal set against Waymo's own app. The new suggestion was a measurable signal: whether Uber's take rate holds in self-driving cities compared with the others. Single source each time; a debate, not a finding. The Q3 buyback figure is Verified against Uber's Q3 2026 release ; the Delivery Hero terms and timing were not checked · 2026-11-06",
+          "html": "<p><strong>Uber versus self-driving cars.</strong> One side says self-driving fleets need Uber's demand and its flexible driver supply. The other says Waymo and Tesla can go direct. Came back on 11 October with no new argument on either side. On 6 November a long DCF pitch argued the price already assumes the bear case. New on the bear side: if Waymo or Zoox bought Lyft, they would have their own distribution, to which a commenter replied that Lyft's network is too small. A reply also disputed the pitch's 13.5x free-cash-flow multiple, putting it nearer 19x once temporary items are removed. As filed, Q3 2026 buybacks were $750 million, against the &quot;about 50% of annual FCF&quot; the pitch says management promised. The pitch also says the €41.50-a-share Delivery Hero offer's acceptance period ended on 5 November with no result yet. On 18 November it came back with Zoox's Las Vegas deal set against Waymo's own app. The new suggestion was a measurable signal: whether Uber's take rate holds in self-driving cities compared with the others. On 11 December, with the stock at a 52-week low, two replies quoted the Q3 call: a &quot;$10bn milestone-based commitment&quot; to self-driving partners and fleets, ranked behind organic growth and ahead of M&amp;A and buybacks, with third-party capital expected to finance fleets in the long term.</p>",
+          "text": "Uber versus self-driving cars. One side says self-driving fleets need Uber's demand and its flexible driver supply. The other says Waymo and Tesla can go direct. Came back on 11 October with no new argument on either side. On 6 November a long DCF pitch argued the price already assumes the bear case. New on the bear side: if Waymo or Zoox bought Lyft, they would have their own distribution, to which a commenter replied that Lyft's network is too small. A reply also disputed the pitch's 13.5x free-cash-flow multiple, putting it nearer 19x once temporary items are removed. As filed, Q3 2026 buybacks were $750 million, against the \"about 50% of annual FCF\" the pitch says management promised. The pitch also says the €41.50-a-share Delivery Hero offer's acceptance period ended on 5 November with no result yet. On 18 November it came back with Zoox's Las Vegas deal set against Waymo's own app. The new suggestion was a measurable signal: whether Uber's take rate holds in self-driving cities compared with the others. On 11 December, with the stock at a 52-week low, two replies quoted the Q3 call: a \"$10bn milestone-based commitment\" to self-driving partners and fleets, ranked behind organic growth and ahead of M&A and buybacks, with third-party capital expected to finance fleets in the long term. Single source each time; a debate, not a finding. The Q3 buyback figure is Verified against Uber's Q3 2026 release ; the Delivery Hero terms and the call quotes were not checked · 2026-12-11",
           "status": "single-source",
-          "status_html": "<p>Single source each time; a debate, not a finding. The Q3 buyback figure is <strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Uber's Q3 2026 release</a>; the Delivery Hero terms and timing were not checked · 2026-11-06</p>",
-          "updated": "2026-11-06",
+          "status_html": "<p>Single source each time; a debate, not a finding. The Q3 buyback figure is <strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001543151/000154315126000039/uberq326earningspressrelea.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Uber's Q3 2026 release</a>; the Delivery Hero terms and the call quotes were not checked · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "SEC filing"
           ],
@@ -6096,12 +6373,13 @@
         },
         {
           "headline": "<strong>&quot;AI losers&quot; in data and information businesses</strong>",
-          "html": "<p><strong>&quot;AI losers&quot; in data and information businesses</strong> (Wolters Kluwer, RELX, Intuit, S&amp;P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who &quot;absolutely hate them to the bone ... but they don't leave&quot;. On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted.</p>",
-          "text": "\"AI losers\" in data and information businesses (Wolters Kluwer, RELX, Intuit, S&P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who \"absolutely hate them to the bone ... but they don't leave\". On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted. Single source either way; the Burry purchase is Reported, from Stocktwits · 2026-12-08",
+          "html": "<p><strong>&quot;AI losers&quot; in data and information businesses</strong> (Wolters Kluwer, RELX, Intuit, S&amp;P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who &quot;absolutely hate them to the bone ... but they don't leave&quot;. On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted. On 9 December Adobe guided fiscal 2027 ending ARR growth of about 3%, after 9.5% in fiscal 2026, with revenue of $27.90–28.10 billion on about 365 million diluted shares. On 11 December a Barron's column reposted in the sub argued Adobe should run as a slow-growth company that buys back its shares.</p>",
+          "text": "\"AI losers\" in data and information businesses (Wolters Kluwer, RELX, Intuit, S&P Global, job portals). Several fund letters and members argue the market is over-discounting AI disruption. On 11 October a commenter who used Wolters Kluwer's UpToDate at work argued the opposite for that product, saying Open Evidence is taking its users — the first hands-on counter-argument the feed has recorded. On 14 October the debate narrowed to Intuit, nominated as a value trap on the strength of one member's own AI-assisted tax return and defended on the grounds that QuickBooks, not TurboTax, carries the value. Adobe was defended on switching costs three days after a former employee called it a trap. On 23 October both names came back with better material on each side: a filings-sourced Adobe memo whose argument is what the price implies rather than what it is worth — about 2.1% annual owner-earnings growth for ten years at a 10% required return — against a US Steel analogy the author rebutted at length; and a Wolters Kluwer holder calling it fairly valued rather than cheap, naming Expert AI adoption, corporate expense growth and earnings quality as the open questions and waiting for the November report, which the thread does not date. On 9 November a holder pitched Wolters Kluwer and Verisk as AI winners instead, arguing that checking whether information is correct becomes scarce; a reply said that is already priced in. Coverage dated 16 November reports Michael Burry adding to Adobe at about $246, by his own statement rather than a filing, and the sub took it up on 18 November. The thread's top reply put the switching-cost case as customers who \"absolutely hate them to the bone ... but they don't leave\". On 8 December an Adobe-versus-Coca-Cola thread asked for the disruption to show up in the numbers; the closest figure offered was Q3 subscription costs up 24% against subscription revenue up 14%, as posted. On 9 December Adobe guided fiscal 2027 ending ARR growth of about 3%, after 9.5% in fiscal 2026, with revenue of $27.90–28.10 billion on about 365 million diluted shares. On 11 December a Barron's column reposted in the sub argued Adobe should run as a slow-growth company that buys back its shares. Single source either way; Adobe's FY2027 targets are Verified against its Q4 FY2026 release ; the Burry purchase is Reported, from Stocktwits · 2026-12-11",
           "status": "single-source",
-          "status_html": "<p>Single source either way; the Burry purchase is Reported, from <a href=\"https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-adobe-and-mercado-libre-exits-orcl-cat-puts/cNbJcE0R9gK\" target=\"_blank\" rel=\"noopener noreferrer\">Stocktwits</a> · 2026-12-08</p>",
-          "updated": "2026-12-08",
+          "status_html": "<p>Single source either way; Adobe's FY2027 targets are <strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its Q4 FY2026 release</a>; the Burry purchase is Reported, from <a href=\"https://stocktwits.com/news-articles/markets/equity/michael-burry-buys-more-of-adobe-and-mercado-libre-exits-orcl-cat-puts/cNbJcE0R9gK\" target=\"_blank\" rel=\"noopener noreferrer\">Stocktwits</a> · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
+            "SEC filing",
             "stocktwits.com"
           ],
           "due": null,
